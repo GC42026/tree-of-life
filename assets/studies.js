@@ -1,0 +1,151 @@
+// Edit the blocks in this file to add or revise a study.
+window.TREE_STUDIES = [
+  {
+    "slug": "keter",
+    "title": "Keter",
+    "hebrew": "כתר",
+    "blocks": [
+      "**Crown.** This library holds the questions that give the whole Tree its direction.",
+      "# Study queue",
+      "- What do we seek when we study sacred text, natural forms, and inner experience together?",
+      "- Who is undergoing the story when a Tanakh narrative is read as an inner process?",
+      "- What kind of understanding should change the way we study or act?",
+      "# Practice",
+      "Give each new line of inquiry one guiding question. Revisit it after the first study and record how it changed."
+    ]
+  },
+  {
+    "slug": "chokhmah",
+    "title": "Chokhmah",
+    "hebrew": "חכמה",
+    "blocks": [
+      "**Wisdom.** This library holds first insights, intuitions, and connections worth investigating.",
+      "# Study queue",
+      "- The human pentagram as a reference pose for exploring limb motion.",
+      "- Microcosm and macrocosm as a lens for seeing a shared structure at different scales.",
+      "# Practice",
+      "Sketch the intuition plainly, then name an observation or text that would sharpen it. See the [limb-motion study](./assets/limb-range-of-motion.png)."
+    ]
+  },
+  {
+    "slug": "binah",
+    "title": "Binah",
+    "hebrew": "בינה",
+    "blocks": [
+      "**Understanding.** This library develops distinctions, definitions, and methods that help us think through an insight.",
+      "# Study queue",
+      "- Time and space in Tanakh interpretation. Compare peshat, historical inquiry, and the Kabbalistic reading of narratives as spiritual relations.",
+      "- Comparative universality. Define the feature being compared, check chronology and provenance, and distinguish resemblance, convergence, and possible transmission.",
+      "# Practice",
+      "For each comparison, write down what explicitly corresponds and what would make the two cases meaningfully different."
+    ]
+  },
+  {
+    "slug": "chesed",
+    "title": "Chesed",
+    "hebrew": "חסד",
+    "blocks": [
+      "**Kindness.** This library explores giving, hospitality, and conditions that make learning more open to others.",
+      "# Study queue",
+      "- Giving and receiving as spiritual and interpersonal relationships.",
+      "- Opening parts of the Tanakh research to readers in a way they can enter, follow, and use.",
+      "# Practice",
+      "For one study, write an accessible entry point and give a reader a concrete way to follow the inquiry."
+    ]
+  },
+  {
+    "slug": "gevurah",
+    "title": "Gevurah",
+    "hebrew": "גבורה",
+    "blocks": [
+      "**Strength and discernment.** This library holds limits, tests, and studies where careful distinctions change the result.",
+      "# Venus, Mars, and the crossover",
+      "**Jewish source.** *The Beginning of Wisdom* associates Mars with Gevurah and Venus with Netzach. Counting from Keter, Gevurah is fifth and Netzach seventh. [Planetary correspondences](https://www.sefaria.org/The_Beginning_of_Wisdom.4?lang=bi) · [Sefirot in order](https://www.chabad.org/library/article_cdo/aid/137112/jewish/Two-Systems-of-Ten-Sefirot.htm)",
+      "**Observed pattern and model.** Successive Venus alignments with Earth make a near pentagram, with a gap of about 2.4° in our circular model. Seven Mars alignment intervals make a near seven-sided figure, with about 19° left unclosed. Venus jumps across the circle, while Mars moves around its rim. [NASA on the near 13-to-8 return](https://eclipse.gsfc.nasa.gov/transit/catalog/VenusCatalog.html) · [Planetary orbit gallery](./assets/planetary-orbit-patterns.png).",
+      "**Our reading.** Venus gives five, the number of Gevurah, and Mars gives seven, the number of Netzach. Earth participates in both geometries. The crossover concerns the counts in the chosen alignment patterns.",
+      "**Practice.** Trace five equal strokes, skipping one point clockwise and turning right 144° after each stroke. Then connect the same five marks around the rim and compare what the order changes. [Watch the tracing animation](./assets/venus-pentagram-gesture.gif).",
+      "[Continue in Netzach to study recurrence and drift](#netzach)."
+    ]
+  },
+  {
+    "slug": "tiferet",
+    "title": "Tiferet",
+    "hebrew": "תפארת",
+    "blocks": [
+      "**Beauty and harmony.** This library brings different lenses into one coherent account.",
+      "# Study queue",
+      "- A visual atlas as a way to bring textual, visual, historical, and spiritual study into conversation.",
+      "- The human form as a meeting point for spatial movement and symbolic reading.",
+      "# Practice",
+      "When two studies seem to illuminate one another, write down what each contributes to the shared picture. Preserve their source links so the reader can follow both paths."
+    ]
+  },
+  {
+    "slug": "netzach",
+    "title": "Netzach",
+    "hebrew": "נצח",
+    "blocks": [
+      "**Endurance.** This library studies recurrence, sustained practice, and what changes across repeated cycles.",
+      "# Venus and Mars viewed through recurrence",
+      "Venus belongs here through the traditional correspondence to Netzach and through the question of how a relationship persists across imperfect returns. In the model, the next Venus alignment after nearly eight years lands a little short of the previous cycle’s start. [Watch Venus’s alignments](./assets/venus-traces-the-pentagram.gif).",
+      "**Practice.** Watch the first, fifth, and sixth alignments. Record what repeats in the relationship and what shifts in the location. Use the same question for a repeating study or observation practice.",
+      "[Read the full Venus–Mars crossover in Gevurah](#gevurah)."
+    ]
+  },
+  {
+    "slug": "hod",
+    "title": "Hod",
+    "hebrew": "הוד",
+    "blocks": [
+      "**Splendor.** This library studies the words, numbers, and representations through which we express an insight.",
+      "# Study queue",
+      "- Hebrew textual transmission and Masoretic vocalization.",
+      "- The language of branches and the difference between a physical image and the spiritual relation it can express.",
+      "- Translating movement into diagrams, formulas, and spoken instructions.",
+      "# Practice",
+      "Put one idea into Hebrew wording, plain English, and a diagram. Record what each expression preserves."
+    ]
+  },
+  {
+    "slug": "yesod",
+    "title": "Yesod",
+    "hebrew": "יסוד",
+    "blocks": [
+      "**Foundation.** This library studies the rules that connect states and sustain repeated patterns. The enneagram is our first entry.",
+      "# Enneagram, recurrence, and intervention",
+      "**Mathematics.** The six-point route, 1 → 4 → 2 → 8 → 5 → 7 → 1, follows the repeating decimal digits of 1/7. The remaining points, 3, 6, and 9, make a triangle. Taking every second step splits the six-point route into 1 → 2 → 5 → 1 and 4 → 8 → 7 → 4. Here, one process can appear to be two depending on when you look.",
+      "**Tradition and evidence.** Gurdjieff used the symbol to discuss unfolding processes and inputs at critical intervals. In the Riso–Hudson personality system, integration and disintegration traverse the same links in opposite directions. A systematic review found little research supporting those proposed movements between types. [Ouspensky’s account](https://gurdjieff.work/texts/isotm.pdf) · [Riso–Hudson directions](https://www.enneagraminstitute.com/how-the-enneagram-system-works/) · [Research review](https://pubmed.ncbi.nlm.nih.gov/33332604/).",
+      "**Our placement.** Yesod gives the study a home because the rule governing transitions is the foundation of the visible pattern.",
+      "**Practice for the consciousness lab.** When an observation starts to harden into an explanation, say what you expect to see next and what would make you revise that expectation. Then observe and record whether you updated. Change when you sample a repeated process and see whether a previously hidden transition appears."
+    ]
+  },
+  {
+    "slug": "malkhut",
+    "title": "Malkhut",
+    "hebrew": "מלכות",
+    "blocks": [
+      "**Kingship.** This library holds the work as it takes concrete form in demonstrations, experiments, and tools.",
+      "# Study queue",
+      "- Consciousness lab sessions and their observations.",
+      "- Visual models for studying Tanakh.",
+      "# Practice",
+      "Record the date, the artifact or observation, the test or procedure, the result, and the change it suggests for the next iteration.",
+      "# Studies",
+      "[Evidence in Longevity and Clinical AI](#clinical-ai) compares a human aging biomarker with a randomized test of AI-supported breast screening."
+    ]
+  },
+  {
+    "slug": "clinical-ai",
+    "title": "Evidence in Longevity and Clinical AI",
+    "parent": "malkhut",
+    "blocks": [
+      "**Added November 27, 2026.** These two studies are starting points for following healthy aging and clinical AI. Malkhut is their home because the question is what an intervention or tool actually does when used with people.",
+      "# Longevity and the difference between a biomarker and a longer life",
+      "In a 2023 secondary analysis of the CALERIE randomized trial, 220 healthy adults without obesity were assigned to a calorie-restriction program or a usual-intake control for two years. The intervention group averaged about 12% lower calorie intake. The analysis found a small change, about 2–3%, in the estimated pace of aging on the DunedinPACE DNA methylation measure. Two other clocks, PhenoAge and GrimAge, showed no significant change. The study did not establish whether the participants lived longer or remained healthier for longer. [Primary paper in Nature Aging](https://pubmed.ncbi.nlm.nih.gov/37118425/) · [National Institute on Aging summary](https://www.nia.nih.gov/news/cutting-calories-may-slow-pace-aging-healthy-adults).",
+      "# Clinical AI and breast screening in practice",
+      "The 2026 MASAI randomized study compared an AI-supported mammography workflow with standard reading by two radiologists in Sweden. Among roughly 106,000 women randomly assigned, sensitivity was 80.5% with AI support and 73.8% with standard reading. Specificity was 98.5% in both groups. The rates of cancer diagnosed between scheduled screenings were 1.55 versus 1.76 per 1,000. This met the trial’s non-inferiority criterion. The confidence interval included no difference, leaving a reduction in interval cancers unproven. The workflow used AI to help select which exams needed two readers and to assist radiologists. The reported results concern screening performance, with mortality a separate question. [Primary trial report, hosted by the Max Delbrück Center](https://www.mdc-berlin.de/system/files/document/cjc%202026.02.04.pdf).",
+      "# What to look for next",
+      "For longevity claims, ask whether the endpoint was a biomarker, functional health, disease incidence, or survival. For clinical AI, check who used the tool, what the comparison was, which outcomes moved, and whether the effect holds in a different population or workflow. [Explore Gevurah’s work on setting a fair test](#gevurah)."
+    ]
+  }
+];

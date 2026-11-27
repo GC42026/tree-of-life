@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore ten interlinked libraries of Jewish texts, natural patterns, and practical experiments, organized by the Tree of Life.">
+  <meta name="theme-color" content="#121913">
+  <title>Tree of Life Study Libraries</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/studies.js"></script>
+  <script defer src="./assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#reading">Skip to study</a>
+  <header class="mast">
+    <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">✧</span><span>Tree of Life<span class="brand-sub">Study Libraries</span></span></a>
+    <nav aria-label="Main"><a href="#tree">The Tree</a><a href="#method">Study Method</a></nav>
+  </header>
+  <main class="shell">
+    <section class="intro" id="tree">
+      <div>
+        <p class="hebrew-title" lang="he" dir="rtl">עץ החיים</p>
+        <h1>Tree of Life<br><em>Study Libraries</em></h1>
+      </div>
+      <p class="intro-text">Ten libraries for studying Jewish texts, the patterns of nature, and what those patterns can teach us in practice.</p>
+    </section>
+    <div class="library-layout">
+      <section class="map-panel" aria-labelledby="map-title">
+        <div class="panel-top">
+          <h2 id="map-title">The Tree</h2>
+          <button id="mode" type="button" aria-pressed="false">List view</button>
+        </div>
+        <div id="map" class="map">
+          <canvas id="paths" aria-hidden="true"></canvas>
+          <nav class="nodes" id="nodes" aria-label="Ten sefirot"></nav>
+        </div>
+        <p class="map-footer">Choose a sefirah to open its library.</p>
+      </section>
+      <section class="reading-panel" id="reading" tabindex="-1" aria-label="Selected library">
+        <div class="search-box">
+          <label for="search">Search the libraries</label>
+          <input type="search" id="search" placeholder="e.g. Venus, Hebrew, longevity" autocomplete="off">
+        </div>
+        <div id="search-results" hidden></div>
+        <article id="entry"></article>
+        <noscript><p class="no-script">Enable JavaScript to open the study libraries.</p></noscript>
+      </section>
+    </div>
+    <section id="method" class="method">
+      <h2>Study Method</h2>
+      <p>Each study has a home sphere and links to other spheres when they open a distinct question. We keep textual sources, observations and calculations, symbolic readings, and practical tests visible together. Tanakh entries can develop peshat, historical context, and the Kabbalistic reading of spiritual relations.</p>
+      <p>Begin with <a href="https://www.sefaria.org/Tikkunei_Zohar.17a.1"><i>Patach Eliyahu</i></a>, <a href="https://www.sefaria.org/Sefer_Yetzirah.1"><i>Sefer Yetzirah</i></a>, and <a href="https://www.kabbalah.info/en/the-law-of-roots-and-branches/">Baal HaSulam on roots and branches</a>.</p>
+    </section>
+  </main>
+  <footer class="footer"><span>Tree of Life Study Libraries</span><a href="#tree">Return to the Tree ↑</a></footer>
+</body>
+</html>
