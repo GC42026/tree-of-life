@@ -37,7 +37,8 @@ window.TREE_STUDIES = [
       "- Time and space in Tanakh interpretation. Compare peshat, historical inquiry, and the Kabbalistic reading of narratives as spiritual relations.",
       "- Comparative universality. Define the feature being compared, check chronology and provenance, and distinguish resemblance, convergence, and possible transmission.",
       "# Practice",
-      "For each comparison, write down what explicitly corresponds and what would make the two cases meaningfully different."
+      "For each comparison, write down what explicitly corresponds and what would make the two cases meaningfully different.",
+      "[Personality Scores and Type Boundaries](#personality-scores-and-type-boundaries)"
     ]
   },
   {
@@ -116,7 +117,8 @@ window.TREE_STUDIES = [
       "**Mathematics.** The six-point route, 1 → 4 → 2 → 8 → 5 → 7 → 1, follows the repeating decimal digits of 1/7. The remaining points, 3, 6, and 9, make a triangle. Taking every second step splits the six-point route into 1 → 2 → 5 → 1 and 4 → 8 → 7 → 4. Here, one process can appear to be two depending on when you look.",
       "**Tradition and evidence.** Gurdjieff used the symbol to discuss unfolding processes and inputs at critical intervals. In the Riso–Hudson personality system, integration and disintegration traverse the same links in opposite directions. A systematic review found little research supporting those proposed movements between types. [Ouspensky’s account](https://gurdjieff.work/texts/isotm.pdf) · [Riso–Hudson directions](https://www.enneagraminstitute.com/how-the-enneagram-system-works/) · [Research review](https://pubmed.ncbi.nlm.nih.gov/33332604/).",
       "**Our placement.** Yesod gives the study a home because the rule governing transitions is the foundation of the visible pattern.",
-      "**Practice for the consciousness lab.** When an observation starts to harden into an explanation, say what you expect to see next and what would make you revise that expectation. Then observe and record whether you updated. Change when you sample a repeated process and see whether a previously hidden transition appears."
+      "**Practice for the consciousness lab.** When an observation starts to harden into an explanation, say what you expect to see next and what would make you revise that expectation. Then observe and record whether you updated. Change when you sample a repeated process and see whether a previously hidden transition appears.",
+      "[Related study in Binah on scores and type boundaries](#personality-scores-and-type-boundaries)."
     ]
   },
   {
@@ -146,6 +148,21 @@ window.TREE_STUDIES = [
       "The 2026 MASAI randomized study compared an AI-supported mammography workflow with standard reading by two radiologists in Sweden. Among roughly 106,000 women randomly assigned, sensitivity was 80.5% with AI support and 73.8% with standard reading. Specificity was 98.5% in both groups. The rates of cancer diagnosed between scheduled screenings were 1.55 versus 1.76 per 1,000. This met the trial’s non-inferiority criterion. The confidence interval included no difference, leaving a reduction in interval cancers unproven. The workflow used AI to help select which exams needed two readers and to assist radiologists. The reported results concern screening performance, with mortality a separate question. [Primary trial report, hosted by the Max Delbrück Center](https://www.mdc-berlin.de/system/files/document/cjc%202026.02.04.pdf).",
       "# What to look for next",
       "For longevity claims, ask whether the endpoint was a biomarker, functional health, disease incidence, or survival. For clinical AI, check who used the tool, what the comparison was, which outcomes moved, and whether the effect holds in a different population or workflow. [Explore Gevurah’s work on setting a fair test](#gevurah)."
+    ]
+  },
+  {
+    "slug": "personality-scores-and-type-boundaries",
+    "title": "Personality Scores and Type Boundaries",
+    "parent": "binah",
+    "blocks": [
+      "**November 28, 2026.** What changes when a personality score becomes a type label? The threshold creates a discrete category from a measured score. Binah is this study’s home because the distinction between a measurement and a classification changes what we can infer about a person.",
+      "# Evidence from two measurement approaches",
+      "McCrae and Costa’s 1989 study compared MBTI scores with self-reports and peer ratings on a five-factor personality inventory in 468 adults aged 19–93. In that sample, the authors found four relatively independent MBTI dimensions and found no support for sharp divisions into distinct types. In 2017, Soto and John described a different design in the BFI-2. It measures five broad dimensions and 15 narrower facets. These studies concern the structure of the questionnaires. Using either instrument to predict a particular workplace outcome would require evidence for that specific use. [McCrae and Costa, 1989](https://pubmed.ncbi.nlm.nih.gov/2709300/) · [Soto and John, 2017](https://escholarship.org/uc/item/16x6n05t).",
+      "# A Jewish lens on judgment",
+      "Hillel urges us to consider another person’s position before judging them. Read here as an ethical parallel, that teaching asks what the situation contributed to the behavior we observed. [Pirkei Avot 2:4](https://www.sefaria.org/Pirkei_Avot.2.4?with=Jewish+Thought).",
+      "# Try the cutoff test",
+      "On a fictional 0–100 scale, split scores into two groups at 50. A score of 49 and a score of 51 get different labels, while 51 and 90 get the same label. Move the threshold to 55 and watch which labels change even though the scores stay fixed. In a team discussion, try describing a behavior and its setting before reaching for a type label.",
+      "Yesod’s enneagram study poses a related question. If a model proposes that people move between types, what observations would distinguish a real transition from a change in measurement or context? [Yesod’s enneagram study](#yesod)."
     ]
   }
 ];
