@@ -6,6 +6,7 @@ window.TREE_STUDIES = [
     "hebrew": "כתר",
     "blocks": [
       "**Crown.** This library holds the questions that give the whole Tree its direction.",
+      "[The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)",
       "# Study queue",
       "- What do we seek when we study sacred text, natural forms, and inner experience together?",
       "- Who is undergoing the story when a Tanakh narrative is read as an inner process?",
@@ -162,7 +163,27 @@ window.TREE_STUDIES = [
       "Hillel urges us to consider another person’s position before judging them. Read here as an ethical parallel, that teaching asks what the situation contributed to the behavior we observed. [Pirkei Avot 2:4](https://www.sefaria.org/Pirkei_Avot.2.4?with=Jewish+Thought).",
       "# Try the cutoff test",
       "On a fictional 0–100 scale, split scores into two groups at 50. A score of 49 and a score of 51 get different labels, while 51 and 90 get the same label. Move the threshold to 55 and watch which labels change even though the scores stay fixed. In a team discussion, try describing a behavior and its setting before reaching for a type label.",
-      "Yesod’s enneagram study poses a related question. If a model proposes that people move between types, what observations would distinguish a real transition from a change in measurement or context? [Yesod’s enneagram study](#yesod)."
+      "Yesod’s enneagram study poses a related question. If a model proposes that people move between types, what observations would distinguish a real transition from a change in measurement or context? [Yesod’s enneagram study](#yesod).",
+      "Continue in Keter with [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)."
+    ]
+  },
+  {
+    "slug": "limits-of-human-systems-and-kabbalah",
+    "title": "The Limits of Human Systems and the Aim of Kabbalah",
+    "parent": "keter",
+    "blocks": [
+      "**November 28, 2026.** What kind of knowledge can tell us both how reality works and what it means to succeed within it? This study belongs in Keter because the aim we choose governs how we interpret evidence and judge success.",
+      "# What a human system can tell us",
+      "A workplace profile selects traits, defines a way to measure them, and interprets the results for a purpose. Binah’s cutoff exercise makes the limit visible. A score can stay fixed while its label changes. Replacing types with continuous scores adds detail, while the choice of traits and the purpose of measuring them still shape what the system can tell us. [McCrae and Costa’s study of MBTI dimensions](https://pubmed.ncbi.nlm.nih.gov/2709300/) · [Soto and John’s study of the BFI-2](https://escholarship.org/uc/item/16x6n05t).",
+      "The same distinction applies whenever we use a human system to understand or act. A method can answer the questions its observations and assumptions support. To decide whether a result is worth pursuing, we also need an account of the good it serves. A hiring tool might help predict a defined performance measure if it has been validated for that use. Even then, deciding what counts as good work, who should benefit, and how people should be treated takes judgment beyond the score.",
+      "# What makes the Kabbalistic picture complete",
+      "Baal HaSulam defines Kabbalah as the study of spiritual roots and their causal order, directed toward the revelation of the Creator to the created beings in this world. He connects this purpose to Isaiah’s vision of the earth filled with knowledge of Hashem. In the language of branches, familiar words point to spiritual roots. Read this way, the central question shifts from what category a person fits to how desire, intention, and relation to others participate in the purpose of creation. [The Essence of the Wisdom of Kabbalah](https://kabbalahmedia.info/en/sources/DdbFBXFd?language=source) · [Isaiah 11:9](https://www.sefaria.org/Isaiah.11.9).",
+      "Completeness here concerns the scope and purpose of the picture. It brings together the roots of experience, the person who attains them, and the end toward which the work is directed. Baal HaSulam gives attainment a boundary of its own. In his Foreword to The Book of Zohar, he distinguishes what is revealed through manifestations and their concrete forms from essence itself, which remains beyond our perception. The picture becomes complete in relation to its aim, with each claim confined to what can be attained. [Foreword to The Book of Zohar, §§12–15](https://kabbalahmedia.info/en/sources/tswzgnWk?language=en).",
+      "# What counts as true success",
+      "In Matan Torah, Baal HaSulam connects love of others with dvekut, or adhesion to the Creator. In that framework, the question about success reaches into intention. What am I using my abilities for? Whose good enters my calculation? A promotion or a stronger team can have genuine value. The spiritual question is how I use what I gain and whether my conduct grows toward bestowal. [Matan Torah, §§12–15](https://kabbalahmedia.info/en/sources/2bscFWf4).",
+      "# A practice for the next judgment",
+      "Take one work decision in which you have formed a quick judgment about someone. Write down the behavior you observed, the inference you made, and the outcome you were optimizing for. Then ask what you would do if that person’s good mattered alongside your own. Take one concrete action, such as asking what happened before assigning a motive, and observe what changes. Treat the result as evidence about that interaction. Use the question about intention to continue the inner inquiry.",
+      "[Continue in Binah for the cutoff exercise and the evidence on personality scores.](#personality-scores-and-type-boundaries)"
     ]
   }
 ];
