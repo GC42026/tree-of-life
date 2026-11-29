@@ -39,7 +39,8 @@ window.TREE_STUDIES = [
       "- Comparative universality. Define the feature being compared, check chronology and provenance, and distinguish resemblance, convergence, and possible transmission.",
       "# Practice",
       "For each comparison, write down what explicitly corresponds and what would make the two cases meaningfully different.",
-      "[Personality Scores and Type Boundaries](#personality-scores-and-type-boundaries)"
+      "[Personality Scores and Type Boundaries](#personality-scores-and-type-boundaries)",
+      "For a worked comparison of peshat, historical evidence, and an inward reading, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham)."
     ]
   },
   {
@@ -105,7 +106,8 @@ window.TREE_STUDIES = [
       "- The language of branches and the difference between a physical image and the spiritual relation it can express.",
       "- Translating movement into diagrams, formulas, and spoken instructions.",
       "# Practice",
-      "Put one idea into Hebrew wording, plain English, and a diagram. Record what each expression preserves."
+      "Put one idea into Hebrew wording, plain English, and a diagram. Record what each expression preserves.",
+      "[Hebrew Before Abraham](#hebrew-before-abraham)"
     ]
   },
   {
@@ -184,6 +186,23 @@ window.TREE_STUDIES = [
       "# A practice for the next judgment",
       "Take one work decision in which you have formed a quick judgment about someone. Write down the behavior you observed, the inference you made, and the outcome you were optimizing for. Then ask what you would do if that person’s good mattered alongside your own. Take one concrete action, such as asking what happened before assigning a motive, and observe what changes. Treat the result as evidence about that interaction. Use the question about intention to continue the inner inquiry.",
       "[Continue in Binah for the cutoff exercise and the evidence on personality scores.](#personality-scores-and-type-boundaries)"
+    ]
+  },
+  {
+    "slug": "hebrew-before-abraham",
+    "title": "Hebrew Before Abraham",
+    "parent": "hod",
+    "blocks": [
+      "**November 29, 2026.** In what sense did Hebrew exist before Abraham? Hod is the home for this study because a name, a spoken language, a writing system, and the sacred tongue each transmit something different.",
+      "# What the Tanakh calls Hebrew",
+      "Genesis calls him *Avram ha-Ivri*, Abram the Hebrew. Joshua says Abraham’s ancestors lived beyond the River and served other gods, then recounts how God took Abraham from beyond the River. *Bereshit Rabbah* 42:8 offers three readings of *Ivri*. Rabbi Yehuda puts Abraham on one side and the world on the other. Rabbi Nechemya connects the name with his ancestor Ever. The Rabbis connect it with coming from across the River and speaking the Hebrew language. These are three ways the tradition reads the designation. The person’s title in Genesis supplies no date for the emergence of the language. [Genesis 14:13](https://www.sefaria.org/Genesis.14.13) · [Joshua 24:2–3](https://www.sefaria.org/Joshua.24.2-3) · [Bereshit Rabbah 42:8](https://www.sefaria.org/Bereshit_Rabbah.42.8).",
+      "# What the inscriptions establish",
+      "Historical linguistics classifies Hebrew within the Canaanite branch of Northwest Semitic, alongside Phoenician, Moabite, Ammonite, and Edomite. Earlier speech ancestral to Hebrew is inferred from these relationships. The comparison gives us no direct record of Abraham’s speech or a date when a distinct Hebrew variety first emerged. A securely recognizable example is the late eighth-century BCE Siloam inscription, which tells of two groups of workmen meeting in a water tunnel in Jerusalem. It gives us a dated witness to written Hebrew. Spoken forms can predate the surviving writing, and the script is a separate clue from the language it records. [Jeremy Hutton, Hebrew Language](https://academic.oup.com/reference/62341/reference-article-abstract/554103083) · [The Siloam Inscription](https://www.posenlibrary.com/entry/siloam-inscription).",
+      "# The sacred tongue and the crossing",
+      "*Bereshit Rabbah* 18:4 reads the wordplay of *ish* and *ishah* in Genesis 2:23 as a sign that creation itself took place through the sacred tongue. Within that reading, the sacred tongue precedes Abraham because it belongs to creation. Applying Baal HaSulam’s language of branches as a distinct spiritual reading, the crossing can also describe a change of orientation. In Joshua the land across the River is associated with serving other gods. Read inwardly, crossing becomes a question each person can ask about which aim or authority their desire serves. This is an application of the method to the passage. [Genesis 2:23](https://www.sefaria.org/Genesis.2.23) · [Bereshit Rabbah 18:4](https://www.sefaria.org/Bereshit_Rabbah.18.4) · [The Essence of the Wisdom of Kabbalah](https://kabbalahmedia.info/en/sources/DdbFBXFd?language=source).",
+      "# A way to test the distinction",
+      "Set Genesis 14:13, Joshua 24:2–3, and the Siloam inscription side by side. Mark the title *ha-Ivri*, the phrase *be-ever ha-nahar*, and one ordinary phrase from the inscription such as *ish el re‘ehu* (each man toward his fellow). For each, record what the words say, what the surviving witness can date, and what an interpretation adds. Then read the three midrashic explanations and ask which question each one answers.",
+      "[Binah offers the method for checking how peshat, historical evidence, and an inward reading relate.](#binah)"
     ]
   }
 ];
