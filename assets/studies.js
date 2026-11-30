@@ -92,7 +92,8 @@ window.TREE_STUDIES = [
       "# Venus and Mars viewed through recurrence",
       "Venus belongs here through the traditional correspondence to Netzach and through the question of how a relationship persists across imperfect returns. In the model, the next Venus alignment after nearly eight years lands a little short of the previous cycle’s start. [Watch Venus’s alignments](./assets/venus-traces-the-pentagram.gif).",
       "**Practice.** Watch the first, fifth, and sixth alignments. Record what repeats in the relationship and what shifts in the location. Use the same question for a repeating study or observation practice.",
-      "[Read the full Venus–Mars crossover in Gevurah](#gevurah)."
+      "[Read the full Venus–Mars crossover in Gevurah](#gevurah).",
+      "[Structured Exercise After Colon Cancer](#structured-exercise-after-colon-cancer)"
     ]
   },
   {
@@ -150,7 +151,8 @@ window.TREE_STUDIES = [
       "# Clinical AI and breast screening in practice",
       "The 2026 MASAI randomized study compared an AI-supported mammography workflow with standard reading by two radiologists in Sweden. Among roughly 106,000 women randomly assigned, sensitivity was 80.5% with AI support and 73.8% with standard reading. Specificity was 98.5% in both groups. The rates of cancer diagnosed between scheduled screenings were 1.55 versus 1.76 per 1,000. This met the trial’s non-inferiority criterion. The confidence interval included no difference, leaving a reduction in interval cancers unproven. The workflow used AI to help select which exams needed two readers and to assist radiologists. The reported results concern screening performance, with mortality a separate question. [Primary trial report, hosted by the Max Delbrück Center](https://www.mdc-berlin.de/system/files/document/cjc%202026.02.04.pdf).",
       "# What to look for next",
-      "For longevity claims, ask whether the endpoint was a biomarker, functional health, disease incidence, or survival. For clinical AI, check who used the tool, what the comparison was, which outcomes moved, and whether the effect holds in a different population or workflow. [Explore Gevurah’s work on setting a fair test](#gevurah)."
+      "For longevity claims, ask whether the endpoint was a biomarker, functional health, disease incidence, or survival. For clinical AI, check who used the tool, what the comparison was, which outcomes moved, and whether the effect holds in a different population or workflow. [Explore Gevurah’s work on setting a fair test](#gevurah).",
+      "For a clinical trial that measured survival directly, see [Structured Exercise After Colon Cancer in Netzach](#structured-exercise-after-colon-cancer)."
     ]
   },
   {
@@ -203,6 +205,23 @@ window.TREE_STUDIES = [
       "# A way to test the distinction",
       "Set Genesis 14:13, Joshua 24:2–3, and the Siloam inscription side by side. Mark the title *ha-Ivri*, the phrase *be-ever ha-nahar*, and one ordinary phrase from the inscription such as *ish el re‘ehu* (each man toward his fellow). For each, record what the words say, what the surviving witness can date, and what an interpretation adds. Then read the three midrashic explanations and ask which question each one answers.",
       "[Binah offers the method for checking how peshat, historical evidence, and an inward reading relate.](#binah)"
+    ]
+  },
+  {
+    "slug": "structured-exercise-after-colon-cancer",
+    "title": "Structured Exercise After Colon Cancer",
+    "parent": "netzach",
+    "blocks": [
+      "**November 30, 2026.** Can sustained, supported exercise affect outcomes that matter after colon cancer treatment? This study belongs in Netzach because the intervention depended on maintaining a practice over three years. Its connection to endurance is a way to organize the inquiry.",
+      "# What the CHALLENGE trial found",
+      "Published online June 1, 2025, the phase 3 CHALLENGE trial randomized 889 adults who had undergone surgery and completed adjuvant chemotherapy for stage III or high-risk stage II colon cancer. Patients received either health education and a three-year structured exercise program with coaching or health-education materials alone. At a median 7.9 years of follow-up, five-year disease-free survival was **80.3% versus 73.9%**, an absolute difference of **6.4 percentage points** (95% CI, 0.6 to 12.2). The endpoint counted recurrence, a new primary cancer, or death. Eight-year overall survival, a secondary outcome, was 90.3% versus 83.2%. Musculoskeletal adverse events occurred in 18.5% versus 11.5%. [Primary trial report](https://pubmed.ncbi.nlm.nih.gov/40450658/) · [Trial registry](https://clinicaltrials.gov/study/NCT00819208).",
+      "# What the comparison can tell us",
+      "The trial measured clinical events and survival in a defined post-treatment population. It tested a package that included coaching, so the effect of exercise alone and the minimum effective dose remain open. The results concern survival after colon cancer treatment. A study of aging in the general population would require a different population and endpoints.",
+      "# Practice and purpose",
+      "Maimonides treats care for the body as part of a life directed toward knowing the Creator and calls for becoming accustomed to healthful practices. That provides a Jewish lens on why a practice may be worth sustaining. The trial answers a clinical question about a particular supported program. [Mishneh Torah, Human Dispositions 4:1](https://www.sefaria.org/Mishneh_Torah%2C_Human_Dispositions.4.1?lang=en&with=Translations).",
+      "# A way to evaluate the next claim",
+      "Compare the CHALLENGE trial with the CALERIE study in Malkhut. Write down who was studied, what was compared, what changed, and how long participants were followed. Ask which parts of the intervention someone would have to reproduce and which benefits and harms the study actually measured.",
+      "[Compare the evidence on aging biomarkers in Malkhut](#clinical-ai)."
     ]
   }
 ];
