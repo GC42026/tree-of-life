@@ -80,7 +80,8 @@ window.TREE_STUDIES = [
       "- A visual atlas as a way to bring textual, visual, historical, and spiritual study into conversation.",
       "- The human form as a meeting point for spatial movement and symbolic reading.",
       "# Practice",
-      "When two studies seem to illuminate one another, write down what each contributes to the shared picture. Preserve their source links so the reader can follow both paths."
+      "When two studies seem to illuminate one another, write down what each contributes to the shared picture. Preserve their source links so the reader can follow both paths.",
+      "[How the Divine Names Fit Together](#how-the-divine-names-fit-together)"
     ]
   },
   {
@@ -187,7 +188,8 @@ window.TREE_STUDIES = [
       "In Matan Torah, Baal HaSulam connects love of others with dvekut, or adhesion to the Creator. In that framework, the question about success reaches into intention. What am I using my abilities for? Whose good enters my calculation? A promotion or a stronger team can have genuine value. The spiritual question is how I use what I gain and whether my conduct grows toward bestowal. [Matan Torah, §§12–15](https://kabbalahmedia.info/en/sources/2bscFWf4).",
       "# A practice for the next judgment",
       "Take one work decision in which you have formed a quick judgment about someone. Write down the behavior you observed, the inference you made, and the outcome you were optimizing for. Then ask what you would do if that person’s good mattered alongside your own. Take one concrete action, such as asking what happened before assigning a motive, and observe what changes. Treat the result as evidence about that interaction. Use the question about intention to continue the inner inquiry.",
-      "[Continue in Binah for the cutoff exercise and the evidence on personality scores.](#personality-scores-and-type-boundaries)"
+      "[Continue in Binah for the cutoff exercise and the evidence on personality scores.](#personality-scores-and-type-boundaries)",
+      "See how Gikatilla’s diagram puts the distinction between name and relation to work in [How the Divine Names Fit Together](#how-the-divine-names-fit-together)."
     ]
   },
   {
@@ -222,6 +224,27 @@ window.TREE_STUDIES = [
       "# A way to evaluate the next claim",
       "Compare the CHALLENGE trial with the CALERIE study in Malkhut. Write down who was studied, what was compared, what changed, and how long participants were followed. Ask which parts of the intervention someone would have to reproduce and which benefits and harms the study actually measured.",
       "[Compare the evidence on aging biomarkers in Malkhut](#clinical-ai)."
+    ]
+  },
+  {
+    "slug": "how-the-divine-names-fit-together",
+    "title": "How the Divine Names Fit Together",
+    "parent": "tiferet",
+    "blocks": [
+      "**December 1, 2026.** How can one divine Name gather ten sefirot while different names distinguish individual operations? Tiferet is this study’s home because Gikatilla places the four-letter Name on its middle line and also reads that Name as expressing the unity of the whole Tree.",
+      "# One Name at two scales",
+      "In *Sha’arei Orah*, Gate 5 §99 locates YHVH on the middle line of Tiferet. Gate 9 §2 reads the same Name across all ten sefirot. The local association gives us a place on the Tree. The letter pattern gives us a way to see the Tree as a whole. [Gate 5 §99](https://www.sefaria.org/Sheet.146165) · [Gate 9 §2](https://www.sefaria.org/Sha%27arei_Orah%2C_Ninth_Gate%2C_Second_Sefirah).",
+      "- **Tip of yod** → Keter.",
+      "- **Yod** → Chokhmah.",
+      "- **First heh** → Binah.",
+      "- **Vav** → Chesed, Gevurah, Tiferet, Netzach, Hod, and Yesod.",
+      "- **Final heh** → Malkhut.",
+      "# How the gates connect",
+      "Gikatilla opens his work at Malkhut. Adonai is the gate nearest to created beings and the point of entry. In Gate 1 §18, beneficence reaches this gate from Keter, called Ehyeh, by way of Tiferet. Gate 2 §33 connects El Chai of Yesod with Adonai in its account of prayer. Read as a schematic, the descent runs **Ehyeh → YHVH → Adonai**, while the worshipper begins at Adonai and directs prayer toward unity. Yesod gives a more detailed view of the relationship at the lower end of that route. The arrows indicate relations described in the text. [Gate 1 §§5, 18](https://www.sefaria.org/Sha%27arei_Orah%2C_First_Gate%2C_Tenth_Sefirah) · [Gate 2 §33](https://www.sefaria.org/Sha%27arei_Orah%2C_Second_Gate%2C_Ninth_Sefirah.33).",
+      "# Trace it through the words of prayer",
+      "Read Psalm 51:17 and mark Adonai at the opening. Then read Gikatilla’s account of the Amidah in Gate 2 §33, which connects that opening with the final heh and the closing plea that the words of the mouth be acceptable, drawn from Psalm 19:15, with yod. Draw the Name once as the whole Tree and once as the middle of the descent. Label the first drawing **unity** and the second **relation**. [Psalm 51:17](https://www.sefaria.org/Psalms.51.17) · [Psalm 19:15](https://www.sefaria.org/Psalms.19.15) · [Gate 2 §33](https://www.sefaria.org/Sha%27arei_Orah%2C_Second_Gate%2C_Ninth_Sefirah.33).",
+      "Baal HaSulam gives the reading a further question. In *The Essence of the Wisdom of Kabbalah*, names arise from attainment of actions in relation to the perceiver, while essence lies beyond attainment. For each line on the diagram, ask what relation the name expresses and where the text gives us grounds to draw it. [The Essence of the Wisdom of Kabbalah](https://kabbalahmedia.info/en/sources/DdbFBXFd?language=source).",
+      "[Continue in Keter for Baal HaSulam’s distinction between what is attainable and essence itself.](#limits-of-human-systems-and-kabbalah)"
     ]
   }
 ];
