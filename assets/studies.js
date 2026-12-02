@@ -123,7 +123,8 @@ window.TREE_STUDIES = [
       "**Tradition and evidence.** Gurdjieff used the symbol to discuss unfolding processes and inputs at critical intervals. In the Riso–Hudson personality system, integration and disintegration traverse the same links in opposite directions. A systematic review found little research supporting those proposed movements between types. [Ouspensky’s account](https://gurdjieff.work/texts/isotm.pdf) · [Riso–Hudson directions](https://www.enneagraminstitute.com/how-the-enneagram-system-works/) · [Research review](https://pubmed.ncbi.nlm.nih.gov/33332604/).",
       "**Our placement.** Yesod gives the study a home because the rule governing transitions is the foundation of the visible pattern.",
       "**Practice for the consciousness lab.** When an observation starts to harden into an explanation, say what you expect to see next and what would make you revise that expectation. Then observe and record whether you updated. Change when you sample a repeated process and see whether a previously hidden transition appears.",
-      "[Related study in Binah on scores and type boundaries](#personality-scores-and-type-boundaries)."
+      "[Related study in Binah on scores and type boundaries](#personality-scores-and-type-boundaries).",
+      "[Moses the Faithful Shepherd and the Messianic Figures](#moses-faithful-shepherd-messianic-figures)"
     ]
   },
   {
@@ -244,7 +245,24 @@ window.TREE_STUDIES = [
       "# Trace it through the words of prayer",
       "Read Psalm 51:17 and mark Adonai at the opening. Then read Gikatilla’s account of the Amidah in Gate 2 §33, which connects that opening with the final heh and the closing plea that the words of the mouth be acceptable, drawn from Psalm 19:15, with yod. Draw the Name once as the whole Tree and once as the middle of the descent. Label the first drawing **unity** and the second **relation**. [Psalm 51:17](https://www.sefaria.org/Psalms.51.17) · [Psalm 19:15](https://www.sefaria.org/Psalms.19.15) · [Gate 2 §33](https://www.sefaria.org/Sha%27arei_Orah%2C_Second_Gate%2C_Ninth_Sefirah.33).",
       "Baal HaSulam gives the reading a further question. In *The Essence of the Wisdom of Kabbalah*, names arise from attainment of actions in relation to the perceiver, while essence lies beyond attainment. For each line on the diagram, ask what relation the name expresses and where the text gives us grounds to draw it. [The Essence of the Wisdom of Kabbalah](https://kabbalahmedia.info/en/sources/DdbFBXFd?language=source).",
-      "[Continue in Keter for Baal HaSulam’s distinction between what is attainable and essence itself.](#limits-of-human-systems-and-kabbalah)"
+      "[Continue in Keter for Baal HaSulam’s distinction between what is attainable and essence itself.](#limits-of-human-systems-and-kabbalah)",
+      "For the middle column in a different Zoharic setting, see [Moses the Faithful Shepherd and the Messianic Figures in Yesod](#moses-faithful-shepherd-messianic-figures)."
+    ]
+  },
+  {
+    "slug": "moses-faithful-shepherd-messianic-figures",
+    "title": "Moses the Faithful Shepherd and the Messianic Figures",
+    "parent": "yesod",
+    "blocks": [
+      "**December 2, 2026.** What does the Zohar mean when it places Moses between the messianic figures? Yesod is the home of this study because the passage explicitly includes Yesod in Moses’ level and links that level to the middle column of Tiferet.",
+      "# The Zohar’s middle column",
+      "In *Pinchas* §582, Rabbi Shimon addresses Moses as *Ra‘aya Meheimna*, the Faithful Shepherd. The passage places Messiah ben David in relation to Netzach, Messiah ben Ephraim in relation to Hod, and Moses in the middle, at the level of Tiferet, with Yesod also included. In *Mishpatim* §483, the passage places the banner of Shiloh, identified there with Moses, between the banners of David and Joseph. The identification uses the spelling שילה, which shares the numerical value 345 with משה. Both passages specify a position and a relationship. A claim that Moses reigns over four messiahs would require a passage that explicitly supplies that hierarchy. [Zohar, Pinchas §§581–582](https://www.zohar.com/zohar/Pinchas/chapters/87) · [Zohar, Mishpatim §§477–492](https://www.zohar.com/zohar/Mishpatim/verses/477-492).",
+      "# Two kinds of fours",
+      "*Sukkah* 52b interprets Zechariah’s four craftsmen as Messiah ben David, Messiah ben Yosef, Elijah, and the righteous priest. This is a group of four figures. In *Balak* §179, the Zohar identifies Serayah as a descendant of Dan who comes with Messiah ben Ephraim. The passage gives Serayah a role alongside that messiah. [Sukkah 52b](https://www.sefaria.org/Sukkah.52b) · [Zohar, Balak §179](https://www.zohar.com/zohar/Balak/verses/179).",
+      "*Sanhedrin* 98b asks what the Messiah’s name is and offers several answers. Put four in the order **Menachem (מנחם), Shiloh (שילה), Yinon (ינון), Chanina (חנינה)** and their initials spell משיח. This is a mnemonic made by grouping and reordering answers about a name. The passage also gives the sages’ description of the afflicted one of Rabbi’s house. [Sanhedrin 98b](https://www.sefaria.org/Sanhedrin.98b).",
+      "# Trace the relation in the source",
+      "Draw Netzach, Tiferet, and Hod on one line, with Yesod directly under Tiferet. Place David and Ephraim where *Pinchas* places them. Put Moses in the middle and mark the connection to Yesod. For every additional line, label precisely what the source says: stands between, comes with, or bears the name. Then read Baal HaSulam’s *The Shofar of the Messiah*, where the shofar represents the spread of the wisdom. Ask how that interpretation shifts the emphasis from identifying figures to what people can come to understand. [The Shofar of the Messiah](https://kabbalahmedia.info/en/sources/euK8EscW).",
+      "[Compare how the middle line functions in Tiferet’s study of the divine names.](#how-the-divine-names-fit-together)"
     ]
   }
 ];
