@@ -139,7 +139,8 @@ window.TREE_STUDIES = [
       "# Practice",
       "Record the date, the artifact or observation, the test or procedure, the result, and the change it suggests for the next iteration.",
       "# Studies",
-      "[Evidence in Longevity and Clinical AI](#clinical-ai) compares a human aging biomarker with a randomized test of AI-supported breast screening."
+      "[Evidence in Longevity and Clinical AI](#clinical-ai) compares a human aging biomarker with a randomized test of AI-supported breast screening.",
+      "[Mount Gerizim and Samaritan Worship](#mount-gerizim-and-samaritan-worship)"
     ]
   },
   {
@@ -207,7 +208,8 @@ window.TREE_STUDIES = [
       "*Bereshit Rabbah* 18:4 reads the wordplay of *ish* and *ishah* in Genesis 2:23 as a sign that creation itself took place through the sacred tongue. Within that reading, the sacred tongue precedes Abraham because it belongs to creation. Applying Baal HaSulam’s language of branches as a distinct spiritual reading, the crossing can also describe a change of orientation. In Joshua the land across the River is associated with serving other gods. Read inwardly, crossing becomes a question each person can ask about which aim or authority their desire serves. This is an application of the method to the passage. [Genesis 2:23](https://www.sefaria.org/Genesis.2.23) · [Bereshit Rabbah 18:4](https://www.sefaria.org/Bereshit_Rabbah.18.4) · [The Essence of the Wisdom of Kabbalah](https://kabbalahmedia.info/en/sources/DdbFBXFd?language=source).",
       "# A way to test the distinction",
       "Set Genesis 14:13, Joshua 24:2–3, and the Siloam inscription side by side. Mark the title *ha-Ivri*, the phrase *be-ever ha-nahar*, and one ordinary phrase from the inscription such as *ish el re‘ehu* (each man toward his fellow). For each, record what the words say, what the surviving witness can date, and what an interpretation adds. Then read the three midrashic explanations and ask which question each one answers.",
-      "[Binah offers the method for checking how peshat, historical evidence, and an inward reading relate.](#binah)"
+      "[Binah offers the method for checking how peshat, historical evidence, and an inward reading relate.](#binah)",
+      "See [Mount Gerizim and Samaritan Worship in Malkhut](#mount-gerizim-and-samaritan-worship) for how a difference between Torah witnesses corresponds to the place a community faces in prayer and gathers for ritual."
     ]
   },
   {
@@ -263,6 +265,20 @@ window.TREE_STUDIES = [
       "# Trace the relation in the source",
       "Draw Netzach, Tiferet, and Hod on one line, with Yesod directly under Tiferet. Place David and Ephraim where *Pinchas* places them. Put Moses in the middle and mark the connection to Yesod. For every additional line, label precisely what the source says: stands between, comes with, or bears the name. Then read Baal HaSulam’s *The Shofar of the Messiah*, where the shofar represents the spread of the wisdom. Ask how that interpretation shifts the emphasis from identifying figures to what people can come to understand. [The Shofar of the Messiah](https://kabbalahmedia.info/en/sources/euK8EscW).",
       "[Compare how the middle line functions in Tiferet’s study of the divine names.](#how-the-divine-names-fit-together)"
+    ]
+  },
+  {
+    "slug": "mount-gerizim-and-samaritan-worship",
+    "title": "Mount Gerizim and Samaritan Worship",
+    "parent": "malkhut",
+    "blocks": [
+      "**Question.** How does one sacred place organize worship for a community that lives in two places?",
+      "**Finding, April 30, 2026.** EPA photographer Alaa Badarneh documented the Samaritan Passover sacrifice on Mount Gerizim. The Israelite Samaritan Information Institute identifies two principal communities: Kiryat Luza on the mountain above Nablus, and Holon near Tel Aviv. The institute describes Samaritan synagogues as facing Gerizim. The mountain figures in two distinct practices: people can face it in local worship, and they gather there for the Passover sacrifice. [EPA photo record](https://www.lusa.pt/foto?from=%2Ffotos%3Fimageid%3D47025195%26p%3D1&imageid=47025061) · [Community history](https://www.israelite-samaritans.com/history/) · [Synagogue orientation](https://www.israelite-samaritans.com/religion/synagogues/)",
+      "**Text and inference.** Both Torah traditions name Gerizim as the mountain of blessing in Deuteronomy 11:29. In 27:4 the Masoretic text places the stones on Mount Ebal, while the Samaritan Pentateuch names Mount Gerizim. The altar instruction follows in 27:5–6. In the Samaritan reading, the same mountain carries both the blessing and the altar. The modern practice shows the place the community treats as holy. Establishing which reading came first requires separate manuscript evidence. [Deuteronomy 11:29](https://www.sefaria.org/Deuteronomy.11.29) · [Deuteronomy 27:4–6](https://www.sefaria.org/Deuteronomy.27.4-6) · [Samaritan Torah, parallel edition, 2013](https://www.eerdmans.com/9781467464543/the-israelite-samaritan-version-of-the-torah/) · [Magnar Kartveit, textual survey, 2020](https://www.mdpi.com/2077-1444/11/2/85)",
+      "**Jewish comparison.** Berakhot 30a directs worshippers toward Jerusalem, the Temple and the Holy of Holies according to where they are. The Samaritan and rabbinic sources give two cases in which geographically dispersed worshippers orient themselves toward one sacred center. Each tradition locates that center differently and gives its own reasons. [Berakhot 30a](https://www.sefaria.org/Berakhot.30a)",
+      "**Why Malkhut.** The project files this study under Malkhut because the sources show how a sacred center takes concrete form in the direction a congregation faces and the place it gathers. This is the Tree’s organizing lens.",
+      "**Try it.** Sketch a map with Holon, Gerizim and Jerusalem. Draw one arrow for each prayer direction described by the sources and label the site of the 2026 sacrifice separately. Then make two columns for Deuteronomy 11:29 and 27:4–6. Mark where each Torah tradition agrees and where it gives a different location. Ask which parts of your map you could derive from the verses alone, and which require testimony about practice.",
+      "For the distinct question of what written witnesses can establish about the transmission of Hebrew, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham)."
     ]
   }
 ];
