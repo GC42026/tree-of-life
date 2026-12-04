@@ -25,7 +25,8 @@ window.TREE_STUDIES = [
       "- The human pentagram as a reference pose for exploring limb motion.",
       "- Microcosm and macrocosm as a lens for seeing a shared structure at different scales.",
       "# Practice",
-      "Sketch the intuition plainly, then name an observation or text that would sharpen it. See the [limb-motion study](./assets/limb-range-of-motion.png)."
+      "Sketch the intuition plainly, then name an observation or text that would sharpen it. See the [limb-motion study](./assets/limb-range-of-motion.png).",
+      "[The Circle, the Kav, and the Four Quadrants](#circle-kav-and-four-quadrants)"
     ]
   },
   {
@@ -191,7 +192,8 @@ window.TREE_STUDIES = [
       "# A practice for the next judgment",
       "Take one work decision in which you have formed a quick judgment about someone. Write down the behavior you observed, the inference you made, and the outcome you were optimizing for. Then ask what you would do if that person’s good mattered alongside your own. Take one concrete action, such as asking what happened before assigning a motive, and observe what changes. Treat the result as evidence about that interaction. Use the question about intention to continue the inner inquiry.",
       "[Continue in Binah for the cutoff exercise and the evidence on personality scores.](#personality-scores-and-type-boundaries)",
-      "See how Gikatilla’s diagram puts the distinction between name and relation to work in [How the Divine Names Fit Together](#how-the-divine-names-fit-together)."
+      "See how Gikatilla’s diagram puts the distinction between name and relation to work in [How the Divine Names Fit Together](#how-the-divine-names-fit-together).",
+      "For a worked example of how a diagram can preserve the limits of two different frameworks, see [The Circle, the Kav, and the Four Quadrants in Chokhmah](#circle-kav-and-four-quadrants)."
     ]
   },
   {
@@ -279,6 +281,20 @@ window.TREE_STUDIES = [
       "**Why Malkhut.** The project files this study under Malkhut because the sources show how a sacred center takes concrete form in the direction a congregation faces and the place it gathers. This is the Tree’s organizing lens.",
       "**Try it.** Sketch a map with Holon, Gerizim and Jerusalem. Draw one arrow for each prayer direction described by the sources and label the site of the 2026 sacrifice separately. Then make two columns for Deuteronomy 11:29 and 27:4–6. Mark where each Torah tradition agrees and where it gives a different location. Ask which parts of your map you could derive from the verses alone, and which require testimony about practice.",
       "For the distinct question of what written witnesses can establish about the transmission of Hebrew, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham)."
+    ]
+  },
+  {
+    "slug": "circle-kav-and-four-quadrants",
+    "title": "The Circle, the Kav, and the Four Quadrants",
+    "parent": "chokhmah",
+    "blocks": [
+      "**Question.** How can one diagram bring together Wilber’s four perspectives and the Lurianic circle and line while making clear which relationships each source describes?",
+      "**Dated finding.** In February 1997, Ken Wilber presented four ways of examining a phenomenon in *An Integral Theory of Consciousness*. Cross individual with collective and interior with exterior to get intention and experience, observable behavior, shared culture, and social systems. Wilber also proposed levels of development within each quadrant. The paper presents a theoretical synthesis. It gives no unit for measuring distance between levels or comparing one quadrant’s levels with another’s. [Wilber, 1997, pp. 71–92](https://www.ubiquityuniversity.org/wp-content/uploads/2019/07/OND-Integral-Theory-of-Consciousness-Wilber.pdf)",
+      "**Lurianic source.** In the teaching of the Ari (16th century) reproduced and explained in Baal HaSulam’s *Study of the Ten Sefirot*, the restriction (*tzimtzum*) is described as even around a middle point. A line (*kav*) then extends from the light of Ein Sof into the restricted space. Its beginning touches the surrounding light and its far end does not. A geometric diameter has two endpoints on the circumference. Drawing the kav as a diameter erases the asymmetry spelled out in chapter 2. Baal HaSulam reads the line in terms of the measure of reception. [Bnei Baruch text, vol. 1, part 1, chs. 1–2](https://kabbalahmedia.info/en/sources/e2jgBKLL) · [Chapter 2, §§1–3 and Inner Light](https://kabbalahmedia.info/en/sources/LIMg3y94)",
+      "**Diagram and correspondence.** Put the four Wilber perspectives on a plane inside the cube. Two categorical axes determine the four regions. Keep the vertical dimension for ordered steps in a single chosen developmental line, with spacing left schematic. In a separate overlay, draw the circle, center point, and one-sided kav from the source. If a point marks the person observing in the four-quadrant view, label it separately from the middle point of restriction. Treat any diameter as a study aid for exploring a person’s relation to a whole. The geometry supplies a way to compare the diagrams while the sources supply their meanings.",
+      "**Why Chokhmah.** The first insight is spatial. One diagram classifies perspectives. The other shows a directed relation of reception. Seeing the two structures clearly comes before trying to synthesize them.",
+      "**Try it.** Map one disagreement four ways. Write what you recall intending, one observable action, what the participants understood the shared norm to be, and the rule or incentive that shaped the exchange. Mark entries as observed, reported, or inferred. On a separate sketch, draw both the kav and a diameter and count their points of contact with the enclosing circle. The first exercise tests what each perspective adds. The second tests which drawing preserves the source’s asymmetry.",
+      "For the distinct question of what spiritual attainment asks of the observer, see [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)."
     ]
   }
 ];
