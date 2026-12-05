@@ -54,7 +54,8 @@ window.TREE_STUDIES = [
       "- Giving and receiving as spiritual and interpersonal relationships.",
       "- Opening parts of the Tanakh research to readers in a way they can enter, follow, and use.",
       "# Practice",
-      "For one study, write an accessible entry point and give a reader a concrete way to follow the inquiry."
+      "For one study, write an accessible entry point and give a reader a concrete way to follow the inquiry.",
+      "[Giving That Strengthens the Recipient](#giving-that-strengthens-the-recipient)"
     ]
   },
   {
@@ -193,7 +194,8 @@ window.TREE_STUDIES = [
       "Take one work decision in which you have formed a quick judgment about someone. Write down the behavior you observed, the inference you made, and the outcome you were optimizing for. Then ask what you would do if that person’s good mattered alongside your own. Take one concrete action, such as asking what happened before assigning a motive, and observe what changes. Treat the result as evidence about that interaction. Use the question about intention to continue the inner inquiry.",
       "[Continue in Binah for the cutoff exercise and the evidence on personality scores.](#personality-scores-and-type-boundaries)",
       "See how Gikatilla’s diagram puts the distinction between name and relation to work in [How the Divine Names Fit Together](#how-the-divine-names-fit-together).",
-      "For a worked example of how a diagram can preserve the limits of two different frameworks, see [The Circle, the Kav, and the Four Quadrants in Chokhmah](#circle-kav-and-four-quadrants)."
+      "For a worked example of how a diagram can preserve the limits of two different frameworks, see [The Circle, the Kav, and the Four Quadrants in Chokhmah](#circle-kav-and-four-quadrants).",
+      "For a practical study of the giver’s intention and the benefit a recipient can actually use, see [Giving That Strengthens the Recipient in Chesed](#giving-that-strengthens-the-recipient)."
     ]
   },
   {
@@ -295,6 +297,20 @@ window.TREE_STUDIES = [
       "**Why Chokhmah.** The first insight is spatial. One diagram classifies perspectives. The other shows a directed relation of reception. Seeing the two structures clearly comes before trying to synthesize them.",
       "**Try it.** Map one disagreement four ways. Write what you recall intending, one observable action, what the participants understood the shared norm to be, and the rule or incentive that shaped the exchange. Mark entries as observed, reported, or inferred. On a separate sketch, draw both the kav and a diameter and count their points of contact with the enclosing circle. The first exercise tests what each perspective adds. The second tests which drawing preserves the source’s asymmetry.",
       "For the distinct question of what spiritual attainment asks of the observer, see [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)."
+    ]
+  },
+  {
+    "slug": "giving-that-strengthens-the-recipient",
+    "title": "Giving That Strengthens the Recipient",
+    "parent": "chesed",
+    "blocks": [
+      "**Question.** How can a project create real value for someone else, and what does Kabbalah ask us to examine about our role in giving it?",
+      "**Torah and halakhah.** Deuteronomy 15:7–8 directs the giver to open their hand in response to what the person lacks. In the 12th century, Maimonides reads Leviticus 25:35 as a call to strengthen someone before they fall into dependence. His highest level of tzedakah can take the form of a gift, loan, partnership, or work. The form varies with what would strengthen that person. Immediate relief and support for future independence answer different needs. [Deuteronomy 15:7–8](https://www.sefaria.org/Deuteronomy.15.7-8) · [Leviticus 25:35](https://www.sefaria.org/Leviticus.25.35) · [Mishneh Torah, Gifts to the Poor 10:7](https://www.sefaria.org/Mishneh_Torah,_Gifts_to_the_Poor.10.7)",
+      "**Dated finding, November 2016.** In a randomized trial of low-income households in rural Kenya, Haushofer and Shapiro found that households assigned unconditional cash transfers spent about 36 more purchasing-power-adjusted US dollars per month on nondurable goods than eligible nonrecipients in the same villages, roughly 23% above the comparison mean. The estimate comes from follow-up about nine months after the program began. It establishes a short-term benefit in that setting. Whether the increase persisted or reduced long-term dependence is a separate question. [Haushofer and Shapiro, QJE, §IV.A and Table II](https://doi.org/10.1093/qje/qjw025)",
+      "**Kabbalistic reading.** In *Concerning Bestowal* (1984), Rabash asks whether someone who enjoys helping would give up the role if another person could do it better. The willingness to step aside is his way of examining what governs the giver’s choice. The trial examines a change in the recipient’s circumstances. Rabash examines what the giver serves. A project can take both questions seriously. [Rabash, article 16, Bnei Baruch library](https://www.kabbalah.info/en/concerning-bestowal/)",
+      "**Why Chesed.** The study starts from giving and follows it through to what the other person can do afterward. Chesed is the Tree’s home for that question. A measurable benefit and a change in intention each call for their own evidence.",
+      "**Try it.** Ask one reader or participant what they want to be able to do after using a resource. Agree on one concrete task, such as finding a primary text and explaining its argument unaided. Give them the smallest resource that might help and ask them to try the task. Later, check whether they could still do it and what got in their way. If an existing resource or another teacher would serve them better, offer that route. Record the outcome and privately reflect on how it felt to hand the role over.",
+      "For the distinct question of how Kabbalah frames the purpose of success, see [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)."
     ]
   }
 ];
