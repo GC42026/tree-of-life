@@ -69,7 +69,8 @@ window.TREE_STUDIES = [
       "**Observed pattern and model.** Successive Venus alignments with Earth make a near pentagram, with a gap of about 2.4° in our circular model. Seven Mars alignment intervals make a near seven-sided figure, with about 19° left unclosed. Venus jumps across the circle, while Mars moves around its rim. [NASA on the near 13-to-8 return](https://eclipse.gsfc.nasa.gov/transit/catalog/VenusCatalog.html) · [Planetary orbit gallery](./assets/planetary-orbit-patterns.png).",
       "**Our reading.** Venus gives five, the number of Gevurah, and Mars gives seven, the number of Netzach. Earth participates in both geometries. The crossover concerns the counts in the chosen alignment patterns.",
       "**Practice.** Trace five equal strokes, skipping one point clockwise and turning right 144° after each stroke. Then connect the same five marks around the rim and compare what the order changes. [Watch the tracing animation](./assets/venus-pentagram-gesture.gif).",
-      "[Continue in Netzach to study recurrence and drift](#netzach)."
+      "[Continue in Netzach to study recurrence and drift](#netzach).",
+      "[When an AI–ECG Alert Changes Patient Outcomes](#ai-ecg-alerts-and-patient-outcomes)"
     ]
   },
   {
@@ -157,7 +158,8 @@ window.TREE_STUDIES = [
       "The 2026 MASAI randomized study compared an AI-supported mammography workflow with standard reading by two radiologists in Sweden. Among roughly 106,000 women randomly assigned, sensitivity was 80.5% with AI support and 73.8% with standard reading. Specificity was 98.5% in both groups. The rates of cancer diagnosed between scheduled screenings were 1.55 versus 1.76 per 1,000. This met the trial’s non-inferiority criterion. The confidence interval included no difference, leaving a reduction in interval cancers unproven. The workflow used AI to help select which exams needed two readers and to assist radiologists. The reported results concern screening performance, with mortality a separate question. [Primary trial report, hosted by the Max Delbrück Center](https://www.mdc-berlin.de/system/files/document/cjc%202026.02.04.pdf).",
       "# What to look for next",
       "For longevity claims, ask whether the endpoint was a biomarker, functional health, disease incidence, or survival. For clinical AI, check who used the tool, what the comparison was, which outcomes moved, and whether the effect holds in a different population or workflow. [Explore Gevurah’s work on setting a fair test](#gevurah).",
-      "For a clinical trial that measured survival directly, see [Structured Exercise After Colon Cancer in Netzach](#structured-exercise-after-colon-cancer)."
+      "For a clinical trial that measured survival directly, see [Structured Exercise After Colon Cancer in Netzach](#structured-exercise-after-colon-cancer).",
+      "For how alert thresholds affect the evidence needed in acute care and rhythm surveillance, see [When an AI–ECG Alert Changes Patient Outcomes in Gevurah](#ai-ecg-alerts-and-patient-outcomes)."
     ]
   },
   {
@@ -311,6 +313,20 @@ window.TREE_STUDIES = [
       "**Why Chesed.** The study starts from giving and follows it through to what the other person can do afterward. Chesed is the Tree’s home for that question. A measurable benefit and a change in intention each call for their own evidence.",
       "**Try it.** Ask one reader or participant what they want to be able to do after using a resource. Agree on one concrete task, such as finding a primary text and explaining its argument unaided. Give them the smallest resource that might help and ask them to try the task. Later, check whether they could still do it and what got in their way. If an existing resource or another teacher would serve them better, offer that route. Record the outcome and privately reflect on how it felt to hand the role over.",
       "For the distinct question of how Kabbalah frames the purpose of success, see [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)."
+    ]
+  },
+  {
+    "slug": "ai-ecg-alerts-and-patient-outcomes",
+    "title": "When an AI–ECG Alert Changes Patient Outcomes",
+    "parent": "gevurah",
+    "blocks": [
+      "**Question.** When does an AI alert based on an electrocardiogram (ECG) change what happens to patients, and when does it mainly change what clinicians detect?",
+      "**Survival finding, April 29, 2024.** Lin and colleagues analyzed 15,965 adults who had ECGs in emergency departments or inpatient wards at two Taiwanese hospitals. Patients were randomized to usual care or a workflow that made an AI report available and sent a message to the treating physician when the ECG crossed a prespecified high-risk threshold. At 90 days, 3.6% had died from any cause in the alert group versus 4.3% with usual care, an absolute difference of about 7 deaths per 1,000 patients (hazard ratio 0.83, 95% confidence interval 0.70–0.99). This was a patient outcome in a prospective trial. It measures short-term survival in acute care. Lifespan and healthspan would require separate evidence. [Lin et al., Nature Medicine](https://www.nature.com/articles/s41591-024-02961-4) · [Trial registration](https://clinicaltrials.gov/study/NCT05118035)",
+      "**Detection finding, November 7, 2026.** The single-center LATENT trial randomized 14,665 adults aged 40–85 without prior atrial fibrillation or flutter to AI-guided rhythm surveillance or usual care, with identical ambulatory monitoring offered to matched controls. New atrial fibrillation, flutter, or prespecified precursor findings were detected within 90 days in 0.74% versus 0.48% (odds ratio 1.54, 95% confidence interval 1.01–2.37). Reclassifying one event would have moved the result above the conventional significance threshold. Atrial fibrillation or flutter alone did not differ significantly, and the trial did not establish that the strategy prevents stroke or improves survival. [Lee et al., Circulation abstract](https://pubmed.ncbi.nlm.nih.gov/42998297/) · [LATENT design paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13598612/)",
+      "**What travels to another hospital?** The mortality result concerns the report, the alert, and clinicians’ responses as a package. The study used a cutoff intended to alert on roughly the highest-risk tenth of patients. The effect of a different cutoff, or of the same cutoff in a hospital that orders ECGs or responds to alerts differently, remains uncertain. The confidence interval leaves room for a small benefit, and the trial does not identify which clinical response drove the result.",
+      "**Why Gevurah.** This is the library of discernment. Its question here is where to set a boundary that warrants interrupting a clinician. A cutoff determines who gets attention. A trial must then show whether the workflow changes an outcome worth the interruption. The sefirah is the project’s organizing lens.",
+      "**Try it.** Take the next clinical AI claim and write four lines: who was eligible, what the comparison group received, which action the alert prompted, and what happened to patients afterward. Express the main outcome per 1,000 people. Then name a burden to check, such as extra monitoring, and the endpoint a follow-up trial would need to measure. For rhythm surveillance, that could be stroke alongside bleeding if detection leads to more anticoagulation.",
+      "For a different clinical workflow, see [Evidence in Longevity and Clinical AI](#clinical-ai), which examines AI-supported breast screening."
     ]
   }
 ];
