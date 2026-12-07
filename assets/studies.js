@@ -41,7 +41,8 @@ window.TREE_STUDIES = [
       "# Practice",
       "For each comparison, write down what explicitly corresponds and what would make the two cases meaningfully different.",
       "[Personality Scores and Type Boundaries](#personality-scores-and-type-boundaries)",
-      "For a worked comparison of peshat, historical evidence, and an inward reading, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham)."
+      "For a worked comparison of peshat, historical evidence, and an inward reading, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham).",
+      "[From Creating the World to Sustaining It](#zohar-torah-creating-and-sustaining)"
     ]
   },
   {
@@ -215,7 +216,8 @@ window.TREE_STUDIES = [
       "# A way to test the distinction",
       "Set Genesis 14:13, Joshua 24:2–3, and the Siloam inscription side by side. Mark the title *ha-Ivri*, the phrase *be-ever ha-nahar*, and one ordinary phrase from the inscription such as *ish el re‘ehu* (each man toward his fellow). For each, record what the words say, what the surviving witness can date, and what an interpretation adds. Then read the three midrashic explanations and ask which question each one answers.",
       "[Binah offers the method for checking how peshat, historical evidence, and an inward reading relate.](#binah)",
-      "See [Mount Gerizim and Samaritan Worship in Malkhut](#mount-gerizim-and-samaritan-worship) for how a difference between Torah witnesses corresponds to the place a community faces in prayer and gathers for ritual."
+      "See [Mount Gerizim and Samaritan Worship in Malkhut](#mount-gerizim-and-samaritan-worship) for how a difference between Torah witnesses corresponds to the place a community faces in prayer and gathers for ritual.",
+      "For how the Zohar develops a related creation motif into a claim about the reader’s role, see [From Creating the World to Sustaining It in Binah](#zohar-torah-creating-and-sustaining)."
     ]
   },
   {
@@ -327,6 +329,20 @@ window.TREE_STUDIES = [
       "**Why Gevurah.** This is the library of discernment. Its question here is where to set a boundary that warrants interrupting a clinician. A cutoff determines who gets attention. A trial must then show whether the workflow changes an outcome worth the interruption. The sefirah is the project’s organizing lens.",
       "**Try it.** Take the next clinical AI claim and write four lines: who was eligible, what the comparison group received, which action the alert prompted, and what happened to patients afterward. Express the main outcome per 1,000 people. Then name a burden to check, such as extra monitoring, and the endpoint a follow-up trial would need to measure. For rhythm surveillance, that could be stroke alongside bleeding if detection leads to more anticoagulation.",
       "For a different clinical workflow, see [Evidence in Longevity and Clinical AI](#clinical-ai), which examines AI-supported breast screening."
+    ]
+  },
+  {
+    "slug": "zohar-torah-creating-and-sustaining",
+    "title": "From Creating the World to Sustaining It",
+    "parent": "binah",
+    "blocks": [
+      "**Question.** What changes when the Zohar moves from God looking into Torah to the human reader looking into the same Torah?",
+      "**Start with Tanakh.** In Genesis 1:3, God speaks and light comes to be. In Proverbs 8:22–31, personified Wisdom speaks of being present before and during the ordering of creation. The word *amon* in verse 30 is the hinge of the later reading. Bereshit Rabbah 1:1 offers several meanings before reading it as *uman*, an artisan. The midrash gives the example of a palace builder using plans, then describes God looking into Torah to create the world. [Genesis 1:1–3](https://www.sefaria.org/Genesis.1.1-3) · [Proverbs 8:22–31](https://www.sefaria.org/Proverbs.8.22-31) · [Bereshit Rabbah 1:1](https://www.sefaria.org/Bereshit_Rabbah.1.1?with=Tanakh)",
+      "**Dated finding.** The Zohar, whose core text emerged in late 13th-century Castile according to Daniel Matt’s historical introduction, makes the shared image do a second job. In Terumah §§635–640, God looks at the Torah’s words about light and creates light. Then a person looks into Torah and occupies themselves with it, thereby sustaining the world. The two clauses repeat the act of looking and change the subject and the result. The passage explicitly describes study as sustaining creation. The juxtaposition with Bereshit Rabbah establishes a shared motif and an extension in the Zohar passage. It leaves the route of transmission open. [Zohar, Terumah §§635–640, Aramaic and translation](https://www.zohar.com/zohar/Trumah/verses/635-643) · [Daniel Matt, Pritzker edition introduction](https://supress.sites-pro.stanford.edu/sites/supress/files/media/file/introduction_by_daniel_matt.pdf)",
+      "**A Kabbalistic reading.** Baal HaSulam’s *Foreword to The Book of Zohar* (§§3–5) limits what readers claim to know. Among other distinctions, he directs attention to what the souls receive from the higher worlds. Using that guidance here, read the sequence as a relation. Torah gives form to a world that can be experienced, and the reader participates by attending to and living through that form. This is an application of the *Foreword* to Terumah. The claim that the reader sustains the world belongs to the Zohar itself. [Baal HaSulam, Foreword, §§3–5](https://kabbalahmedia.info/en/sources/tswzgnWk?language=en)",
+      "**Why Binah.** Its study queue asks what happens when we read sequence and space as spiritual relations. Begin by distinguishing Genesis’s speech, the midrash’s plan, and the Zohar’s repeated act of looking. Then ask what each text adds and which part of the inward reading is our own.",
+      "**Try it over three readings.** First read Genesis 1:3 and Proverbs 8:30 aloud and write what each verse says on its own. Next read the palace comparison in Bereshit Rabbah and mark who looks and what is made. On the third reading, find the two clauses in Zohar §640. Read them aloud and circle the verbs for creating and sustaining. Write one sentence beginning, “The Zohar changes the reader’s role by…” Then choose one action to revisit in light of the reading and describe exactly what changed.",
+      "For the distinct question of how traditions about creation through language relate to the history of spoken and written Hebrew, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham)."
     ]
   }
 ];
