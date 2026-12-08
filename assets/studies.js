@@ -128,7 +128,8 @@ window.TREE_STUDIES = [
       "**Our placement.** Yesod gives the study a home because the rule governing transitions is the foundation of the visible pattern.",
       "**Practice for the consciousness lab.** When an observation starts to harden into an explanation, say what you expect to see next and what would make you revise that expectation. Then observe and record whether you updated. Change when you sample a repeated process and see whether a previously hidden transition appears.",
       "[Related study in Binah on scores and type boundaries](#personality-scores-and-type-boundaries).",
-      "[Moses the Faithful Shepherd and the Messianic Figures](#moses-faithful-shepherd-messianic-figures)"
+      "[Moses the Faithful Shepherd and the Messianic Figures](#moses-faithful-shepherd-messianic-figures)",
+      "[What a Recommendation Can Infer About You](#what-a-recommendation-can-infer)"
     ]
   },
   {
@@ -176,7 +177,8 @@ window.TREE_STUDIES = [
       "# Try the cutoff test",
       "On a fictional 0–100 scale, split scores into two groups at 50. A score of 49 and a score of 51 get different labels, while 51 and 90 get the same label. Move the threshold to 55 and watch which labels change even though the scores stay fixed. In a team discussion, try describing a behavior and its setting before reaching for a type label.",
       "Yesod’s enneagram study poses a related question. If a model proposes that people move between types, what observations would distinguish a real transition from a change in measurement or context? [Yesod’s enneagram study](#yesod).",
-      "Continue in Keter with [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)."
+      "Continue in Keter with [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah).",
+      "For how platforms can infer interests or traits before anyone applies a type label, see [What a Recommendation Can Infer About You in Yesod](#what-a-recommendation-can-infer)."
     ]
   },
   {
@@ -343,6 +345,20 @@ window.TREE_STUDIES = [
       "**Why Binah.** Its study queue asks what happens when we read sequence and space as spiritual relations. Begin by distinguishing Genesis’s speech, the midrash’s plan, and the Zohar’s repeated act of looking. Then ask what each text adds and which part of the inward reading is our own.",
       "**Try it over three readings.** First read Genesis 1:3 and Proverbs 8:30 aloud and write what each verse says on its own. Next read the palace comparison in Bereshit Rabbah and mark who looks and what is made. On the third reading, find the two clauses in Zohar §640. Read them aloud and circle the verbs for creating and sustaining. Write one sentence beginning, “The Zohar changes the reader’s role by…” Then choose one action to revisit in light of the reading and describe exactly what changed.",
       "For the distinct question of how traditions about creation through language relate to the history of spoken and written Hebrew, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham)."
+    ]
+  },
+  {
+    "slug": "what-a-recommendation-can-infer",
+    "title": "What a Recommendation Can Infer About You",
+    "parent": "yesod",
+    "blocks": [
+      "**Question.** When a recommendation feels uncannily personal, what could the system have predicted? What would it take to show that it had inferred a personality trait?",
+      "**The recommendation loop.** YouTube’s public documentation says it compares viewing habits with those of similar viewers and relies mainly on watch history for homepage recommendations. A published 2016 design describes two steps: retrieve a pool of candidates, then rank them. A personality-themed video can therefore reach a viewer through shared viewing patterns alone. Once shown, the video creates another opportunity to click or watch, which can influence later suggestions. One recommendation cannot identify which signal produced it or establish that a platform assigned an MBTI type. [YouTube Help](https://support.google.com/youtube/answer/16089387) · [Covington, Adams and Sargin, 2016](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)",
+      "**Dated finding, March 11, 2013.** Kosinski and colleagues studied more than 58,000 volunteers who shared Facebook Likes and other information. In cross-validation, Likes predicted questionnaire scores for Big Five openness at a Pearson correlation of 0.43 and extraversion at 0.40. The target was a continuous questionnaire score, and a correlation of 0.43 is a group-level association. It gives no probability that one person was correctly assigned to an MBTI type. [Kosinski, Stillwell and Graepel, PNAS, figure 3](https://doi.org/10.1073/pnas.1218772110)",
+      "**What changes when the input is a face?** Kachur and colleagues (May 22, 2020) used volunteer-submitted photos to predict Big Five self-reports. Across traits, the mean correlation was about 0.24. That design leaves open how much came from anatomy, expression, styling, or other features of the photos. Todorov and Porter (2014) showed that different photos of the same person could change human ratings by as much as photos of different people. Recognizing a face, predicting how it will be judged, and estimating a questionnaire score each require different tests. [Kachur et al., Scientific Reports](https://doi.org/10.1038/s41598-020-65358-6) · [Todorov and Porter, Psychological Science](https://pubmed.ncbi.nlm.nih.gov/24866921/)",
+      "**Why Yesod.** The underlying pattern is a feedback loop. A trace of behavior affects what appears next, and the next exposure lets the system gather another trace. As a distinct Tanakh lens, when Samuel sees Eliav, God directs him away from appearance and height and toward the distinction between human sight and what God sees in the heart. The verse raises a question about what our judgments reach. The studies test what particular signals can predict. [I Samuel 16:6–7](https://www.sefaria.org/I_Samuel.16.6-7)",
+      "**Try it.** Before opening the same recommendation surface on several days, define what would count as an unusually specific match. Record the first ten titles and mark both hits and misses. On a separate clean browsing profile, repeat a short viewing sequence about one topic and record how the suggestions change. Keep the surface, timing, and viewing sequence fixed where possible. A visible shift can show that the feed adapts to behavior under those conditions. It cannot reveal an internal profile or isolate the influence of a single signal.",
+      "For how a continuous score turns into a personality type, see [Personality Scores and Type Boundaries in Binah](#personality-scores-and-type-boundaries)."
     ]
   }
 ];
