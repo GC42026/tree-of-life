@@ -85,7 +85,8 @@ window.TREE_STUDIES = [
       "- The human form as a meeting point for spatial movement and symbolic reading.",
       "# Practice",
       "When two studies seem to illuminate one another, write down what each contributes to the shared picture. Preserve their source links so the reader can follow both paths.",
-      "[How the Divine Names Fit Together](#how-the-divine-names-fit-together)"
+      "[How the Divine Names Fit Together](#how-the-divine-names-fit-together)",
+      "[When the Same Interval Sounds Different](#timbre-and-musical-consonance)"
     ]
   },
   {
@@ -129,7 +130,8 @@ window.TREE_STUDIES = [
       "**Practice for the consciousness lab.** When an observation starts to harden into an explanation, say what you expect to see next and what would make you revise that expectation. Then observe and record whether you updated. Change when you sample a repeated process and see whether a previously hidden transition appears.",
       "[Related study in Binah on scores and type boundaries](#personality-scores-and-type-boundaries).",
       "[Moses the Faithful Shepherd and the Messianic Figures](#moses-faithful-shepherd-messianic-figures)",
-      "[What a Recommendation Can Infer About You](#what-a-recommendation-can-infer)"
+      "[What a Recommendation Can Infer About You](#what-a-recommendation-can-infer)",
+      "For what happens to listening preferences when the sound spectrum changes, see [When the Same Interval Sounds Different in Tiferet](#timbre-and-musical-consonance)."
     ]
   },
   {
@@ -359,6 +361,20 @@ window.TREE_STUDIES = [
       "**Why Yesod.** The underlying pattern is a feedback loop. A trace of behavior affects what appears next, and the next exposure lets the system gather another trace. As a distinct Tanakh lens, when Samuel sees Eliav, God directs him away from appearance and height and toward the distinction between human sight and what God sees in the heart. The verse raises a question about what our judgments reach. The studies test what particular signals can predict. [I Samuel 16:6–7](https://www.sefaria.org/I_Samuel.16.6-7)",
       "**Try it.** Before opening the same recommendation surface on several days, define what would count as an unusually specific match. Record the first ten titles and mark both hits and misses. On a separate clean browsing profile, repeat a short viewing sequence about one topic and record how the suggestions change. Keep the surface, timing, and viewing sequence fixed where possible. A visible shift can show that the feed adapts to behavior under those conditions. It cannot reveal an internal profile or isolate the influence of a single signal.",
       "For how a continuous score turns into a personality type, see [Personality Scores and Type Boundaries in Binah](#personality-scores-and-type-boundaries)."
+    ]
+  },
+  {
+    "slug": "timbre-and-musical-consonance",
+    "title": "When the Same Interval Sounds Different",
+    "parent": "tiferet",
+    "blocks": [
+      "**Question.** A geometric diagram tells us which pitches a rule selects. Can the same interval sound more or less consonant when we change only the sound of the instrument?",
+      "**Dated finding, February 19, 2024.** Marjieh and colleagues collected 235,440 judgments from listeners in the United States and South Korea across five behavioral studies. In the comparison shown in figure 4, the peak in pleasantness near an octave was 12.04 semitones for tones with ordinary harmonic spectra and 12.78 semitones for tones whose upper frequency components were spread farther apart. An exact 2:1 octave is 12 semitones. The peak shifted by about 0.74 semitones with the sound spectrum. It was the preferred interval in the task that moved. The 2:1 ratio stays fixed. [Marjieh et al., Nature Communications, figure 4](https://doi.org/10.1038/s41467-024-45812-z)",
+      "**What makes the result audible.** Two instruments can play the same pitch while producing different mixtures of frequencies above it. When these upper components are shifted, the spacing between the two notes that best aligns them can shift too. The experiment supports a role for how the components of two sounds interact. In another condition, an upper tone modeled on a Javanese bonang produced pleasantness peaks near 2.6 and 4.8 semitones. The authors discuss a possible connection to gamelan tuning. The synthetic tones and listener samples cannot establish how that tuning arose. [Marjieh et al., figures 4–5](https://pmc.ncbi.nlm.nih.gov/articles/PMC11258268/)",
+      "**What listeners bring.** A 2016 experiment by McDermott and colleagues found that the Tsimane’ participants they tested showed no measurable preference for consonant over dissonant chords in their task, while participants with greater exposure to Western music generally showed stronger preferences. This comparison adds a question about musical experience to the 2024 experiment’s direct manipulation of sound. It does not isolate all the differences between the groups. [McDermott et al., Nature](https://www.nature.com/articles/nature18635)",
+      "**Why Tiferet.** The project uses Tiferet to bring distinct accounts of harmony together. A drawing such as Áureo Puerta Carreño’s twelve-note star fixes the relations between pitch classes within its tuning model. An acoustic experiment changes the sound of those pitches. A cross-cultural comparison asks what listeners have learned to hear. Each answers a different part of why a particular interval might sound at rest. [Carreño’s geometric demonstration](https://www.youtube.com/watch?v=klMkBnMYMd4)",
+      "**Try it.** In an additive synthesizer, start at 220 Hz and make a two-note interval. Use upper fundamentals of 440 Hz and about 460 Hz, which give intervals of 12.00 and 12.78 semitones. Make both pairs first with the first four harmonic components (frequency multiples 1, 2, 3, 4 of each note), then with stretched components (approximately 1, 2.10, 3.24, 4.41). Match volume and duration. Listen to the four versions in shuffled order, score pleasantness from 1 to 7, and compare whether your preferred spacing changed with timbre. This is a listening exercise. The paper’s figure 4 provides the comparison across participants.",
+      "For how rules generate recurring patterns, see [Yesod](#yesod)."
     ]
   }
 ];
