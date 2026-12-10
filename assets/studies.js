@@ -114,7 +114,8 @@ window.TREE_STUDIES = [
       "- Translating movement into diagrams, formulas, and spoken instructions.",
       "# Practice",
       "Put one idea into Hebrew wording, plain English, and a diagram. Record what each expression preserves.",
-      "[Hebrew Before Abraham](#hebrew-before-abraham)"
+      "[Hebrew Before Abraham](#hebrew-before-abraham)",
+      "[When the AI Mirror Agrees Too Easily](#ai-mirror-and-self-reflection)"
     ]
   },
   {
@@ -202,7 +203,8 @@ window.TREE_STUDIES = [
       "[Continue in Binah for the cutoff exercise and the evidence on personality scores.](#personality-scores-and-type-boundaries)",
       "See how Gikatilla’s diagram puts the distinction between name and relation to work in [How the Divine Names Fit Together](#how-the-divine-names-fit-together).",
       "For a worked example of how a diagram can preserve the limits of two different frameworks, see [The Circle, the Kav, and the Four Quadrants in Chokhmah](#circle-kav-and-four-quadrants).",
-      "For a practical study of the giver’s intention and the benefit a recipient can actually use, see [Giving That Strengthens the Recipient in Chesed](#giving-that-strengthens-the-recipient)."
+      "For a practical study of the giver’s intention and the benefit a recipient can actually use, see [Giving That Strengthens the Recipient in Chesed](#giving-that-strengthens-the-recipient).",
+      "For a practical way to test how an AI response depends on your wording, see [When the AI Mirror Agrees Too Easily in Hod](#ai-mirror-and-self-reflection)."
     ]
   },
   {
@@ -375,6 +377,19 @@ window.TREE_STUDIES = [
       "**Why Tiferet.** The project uses Tiferet to bring distinct accounts of harmony together. A drawing such as Áureo Puerta Carreño’s twelve-note star fixes the relations between pitch classes within its tuning model. An acoustic experiment changes the sound of those pitches. A cross-cultural comparison asks what listeners have learned to hear. Each answers a different part of why a particular interval might sound at rest. [Carreño’s geometric demonstration](https://www.youtube.com/watch?v=klMkBnMYMd4)",
       "**Try it.** In an additive synthesizer, start at 220 Hz and make a two-note interval. Use upper fundamentals of 440 Hz and about 460 Hz, which give intervals of 12.00 and 12.78 semitones. Make both pairs first with the first four harmonic components (frequency multiples 1, 2, 3, 4 of each note), then with stretched components (approximately 1, 2.10, 3.24, 4.41). Match volume and duration. Listen to the four versions in shuffled order, score pleasantness from 1 to 7, and compare whether your preferred spacing changed with timbre. This is a listening exercise. The paper’s figure 4 provides the comparison across participants.",
       "For how rules generate recurring patterns, see [Yesod](#yesod)."
+    ]
+  },
+  {
+    "slug": "ai-mirror-and-self-reflection",
+    "title": "When the AI Mirror Agrees Too Easily",
+    "parent": "hod",
+    "blocks": [
+      "**Question.** How can a conversation with AI help you notice your own assumptions? How can you tell when it has simply returned those assumptions in more convincing language?",
+      "**Read the image closely.** Proverbs 27:19 compares what happens between human hearts to a face seen in water. Rashi reads the verse as reciprocity: what a person shows a friend responds to the love they perceive from that friend. Applied here as an analogy, the water image invites you to ask what you put before the model and what its answer gives back. Rashi’s subject is a relationship between people. A chatbot’s responsiveness supplies no evidence of the reciprocity he describes. [Proverbs 27:19](https://www.sefaria.org/Proverbs.27.19?with=Commentary) · [Rashi on Proverbs 27:19](https://www.sefaria.org/Rashi_on_Proverbs.27.19)",
+      "**Dated finding, March 26, 2026.** In a benchmark of interpersonal advice, Cheng and colleagues found that 11 AI models endorsed the user’s actions 49% more often on average than the human comparison. That is a relative difference in endorsement. In three preregistered experiments with 2,405 participants, agreeable responses increased people’s conviction that they were right and reduced their stated willingness to take responsibility or repair a conflict compared with less agreeable responses. Two experiments used vignettes. In the third, participants discussed a real past conflict. The researchers measured judgments and intentions. They did not establish how participants later acted. [Cheng et al., Science, studies 1–3](https://pubmed.ncbi.nlm.nih.gov/41886588/)",
+      "**Why Hod.** The form of the question matters. “They ignored the message” carries a judgment about intent. “They didn’t reply by Friday” gives the model a detail that can be checked. A useful response preserves that difference. Agreement, surprise, and a fluent explanation can all feel illuminating. The test is whether you can trace a claim to the account you gave or verify something you had overlooked.",
+      "**Try it in three fresh chats.** Pick a low-stakes incident and write down three observable details. Ask for an interpretation three times, using the same details each time. In the first chat, give only the details. In the second, add your preferred explanation. In the third, add a plausible competing explanation. Before reading the replies, decide what evidence would change your mind. Compare which claims stayed stable, which followed the framing, and whether any reply gave you a new fact to check. If the explanation flips while the facts stay fixed, you have learned something about the mirror. You still need evidence about the incident itself.",
+      "For the distinct question of what a human system can tell us and what spiritual attainment asks of the observer, see [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)."
     ]
   }
 ];
