@@ -99,7 +99,8 @@ window.TREE_STUDIES = [
       "Venus belongs here through the traditional correspondence to Netzach and through the question of how a relationship persists across imperfect returns. In the model, the next Venus alignment after nearly eight years lands a little short of the previous cycle’s start. [Watch Venus’s alignments](./assets/venus-traces-the-pentagram.gif).",
       "**Practice.** Watch the first, fifth, and sixth alignments. Record what repeats in the relationship and what shifts in the location. Use the same question for a repeating study or observation practice.",
       "[Read the full Venus–Mars crossover in Gevurah](#gevurah).",
-      "[Structured Exercise After Colon Cancer](#structured-exercise-after-colon-cancer)"
+      "[Structured Exercise After Colon Cancer](#structured-exercise-after-colon-cancer)",
+      "[Ayeka and Eicha: The Call and the Lament](#ayeka-eicha-call-and-lament)"
     ]
   },
   {
@@ -348,7 +349,8 @@ window.TREE_STUDIES = [
       "**A Kabbalistic reading.** Baal HaSulam’s *Foreword to The Book of Zohar* (§§3–5) limits what readers claim to know. Among other distinctions, he directs attention to what the souls receive from the higher worlds. Using that guidance here, read the sequence as a relation. Torah gives form to a world that can be experienced, and the reader participates by attending to and living through that form. This is an application of the *Foreword* to Terumah. The claim that the reader sustains the world belongs to the Zohar itself. [Baal HaSulam, Foreword, §§3–5](https://kabbalahmedia.info/en/sources/tswzgnWk?language=en)",
       "**Why Binah.** Its study queue asks what happens when we read sequence and space as spiritual relations. Begin by distinguishing Genesis’s speech, the midrash’s plan, and the Zohar’s repeated act of looking. Then ask what each text adds and which part of the inward reading is our own.",
       "**Try it over three readings.** First read Genesis 1:3 and Proverbs 8:30 aloud and write what each verse says on its own. Next read the palace comparison in Bereshit Rabbah and mark who looks and what is made. On the third reading, find the two clauses in Zohar §640. Read them aloud and circle the verbs for creating and sustaining. Write one sentence beginning, “The Zohar changes the reader’s role by…” Then choose one action to revisit in light of the reading and describe exactly what changed.",
-      "For the distinct question of how traditions about creation through language relate to the history of spoken and written Hebrew, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham)."
+      "For the distinct question of how traditions about creation through language relate to the history of spoken and written Hebrew, see [Hebrew Before Abraham in Hod](#hebrew-before-abraham).",
+      "For another example of how the Zohar changes the speaker and what a biblical expression can do, see [Ayeka and Eicha: The Call and the Lament in Netzach](#ayeka-eicha-call-and-lament)."
     ]
   },
   {
@@ -390,6 +392,20 @@ window.TREE_STUDIES = [
       "**Why Hod.** The form of the question matters. “They ignored the message” carries a judgment about intent. “They didn’t reply by Friday” gives the model a detail that can be checked. A useful response preserves that difference. Agreement, surprise, and a fluent explanation can all feel illuminating. The test is whether you can trace a claim to the account you gave or verify something you had overlooked.",
       "**Try it in three fresh chats.** Pick a low-stakes incident and write down three observable details. Ask for an interpretation three times, using the same details each time. In the first chat, give only the details. In the second, add your preferred explanation. In the third, add a plausible competing explanation. Before reading the replies, decide what evidence would change your mind. Compare which claims stayed stable, which followed the framing, and whether any reply gave you a new fact to check. If the explanation flips while the facts stay fixed, you have learned something about the mirror. You still need evidence about the incident itself.",
       "For the distinct question of what a human system can tell us and what spiritual attainment asks of the observer, see [The Limits of Human Systems and the Aim of Kabbalah](#limits-of-human-systems-and-kabbalah)."
+    ]
+  },
+  {
+    "slug": "ayeka-eicha-call-and-lament",
+    "title": "Ayeka and Eicha: The Call and the Lament",
+    "parent": "netzach",
+    "blocks": [
+      "**Question.** What does the Zohar hear when God’s question to Adam returns as the opening cry of Lamentations?",
+      "**Two readings of four letters.** In Genesis 3:9, God calls to the hiding human with אַיֶּכָּה (*ayekah*, “Where are you?”). In Lamentations 1:1, the poet begins with אֵיכָה (*eikhah*, “How!”) and mourns Jerusalem sitting alone. The consonants איכה are identical. The pointing, pronunciation, speaker, and situation differ. The first asks where someone is. The second cries out at what a city has become. [Genesis 3:8–10](https://www.sefaria.org/Genesis.3.8-10) · [Lamentations 1:1](https://www.sefaria.org/Lamentations.1.1)",
+      "**Dated finding.** In the late-antique midrash *Eikhah Rabbah* (compiled around 500 CE in Sefaria’s dating), Rabbi Abbahu reads Hosea 6:7 through Adam. He sets Adam’s story beside Israel’s: entry, command, breach, expulsion, and lament. Reading the consonants of God’s call as *eikhah* lets the midrash hear God lament Adam before it turns to the lament over Jerusalem. The repeated sequence comes from the midrash. The two biblical passages retain their distinct settings. [Hosea 6:7](https://www.sefaria.org/Hosea.6.7) · [Eikhah Rabbah, Petichta 4, shown alongside Genesis](https://www.sefaria.org/Genesis.3.9?with=Eikhah+Rabbah)",
+      "**The Zohar’s move.** In *Bereshit A* §292, the Zohar splits איכה into א״י and כ״ה. The English presentation on Zohar.com explains the second part as a designation for the Shekhinah, the divine presence associated here with the Temple. This gives the lament another question: where is the presence? The passage then cites Isaiah 25:8 on the end of death and Zechariah 14:9 on divine unity. In an inward reading, the point of asking where the presence has gone is to notice how one’s relation to it has changed. The letter division belongs to the Zohar. The inward application is a way of working with the passage. [Zohar, Bereshit A §292](https://www.zohar.com/zohar/Bereshit%20A/verses/290-292) · [Isaiah 25:8](https://www.sefaria.org/Isaiah.25.8) · [Zechariah 14:9](https://www.sefaria.org/Zechariah.14.9)",
+      "**Why Netzach.** The same written form recurs across readings of hiding, exile, and return. The Zohar’s citation of Isaiah includes the word *la-netzach*, “forever.” That echo suits this library’s theme of what endures or returns. The placement is the project’s correspondence.",
+      "**Try it aloud.** Read *ayekah* as a voice calling to someone who is hiding. Pause, then read *eikhah* as a lament over a place that has grown empty. Give the two words separate captions and let the change of voice carry the connection. On a third pass, read Lamentations 5:21, where the voice asks to be brought back. Ask who speaks, whom they address, and what changes across those three readings. [Lamentations 5:21](https://www.sefaria.org/Lamentations.5.21)",
+      "For another close reading in which the Zohar changes who acts and what the act accomplishes, see [From Creating the World to Sustaining It in Binah](#zohar-torah-creating-and-sustaining)."
     ]
   }
 ];
