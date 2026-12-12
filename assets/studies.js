@@ -116,7 +116,8 @@ window.TREE_STUDIES = [
       "# Practice",
       "Put one idea into Hebrew wording, plain English, and a diagram. Record what each expression preserves.",
       "[Hebrew Before Abraham](#hebrew-before-abraham)",
-      "[When the AI Mirror Agrees Too Easily](#ai-mirror-and-self-reflection)"
+      "[When the AI Mirror Agrees Too Easily](#ai-mirror-and-self-reflection)",
+      "[How Heh and Qof Took Shape](#heh-qof-hebrew-letter-forms)"
     ]
   },
   {
@@ -263,7 +264,8 @@ window.TREE_STUDIES = [
       "Read Psalm 51:17 and mark Adonai at the opening. Then read Gikatilla’s account of the Amidah in Gate 2 §33, which connects that opening with the final heh and the closing plea that the words of the mouth be acceptable, drawn from Psalm 19:15, with yod. Draw the Name once as the whole Tree and once as the middle of the descent. Label the first drawing **unity** and the second **relation**. [Psalm 51:17](https://www.sefaria.org/Psalms.51.17) · [Psalm 19:15](https://www.sefaria.org/Psalms.19.15) · [Gate 2 §33](https://www.sefaria.org/Sha%27arei_Orah%2C_Second_Gate%2C_Ninth_Sefirah.33).",
       "Baal HaSulam gives the reading a further question. In *The Essence of the Wisdom of Kabbalah*, names arise from attainment of actions in relation to the perceiver, while essence lies beyond attainment. For each line on the diagram, ask what relation the name expresses and where the text gives us grounds to draw it. [The Essence of the Wisdom of Kabbalah](https://kabbalahmedia.info/en/sources/DdbFBXFd?language=source).",
       "[Continue in Keter for Baal HaSulam’s distinction between what is attainable and essence itself.](#limits-of-human-systems-and-kabbalah)",
-      "For the middle column in a different Zoharic setting, see [Moses the Faithful Shepherd and the Messianic Figures in Yesod](#moses-faithful-shepherd-messianic-figures)."
+      "For the middle column in a different Zoharic setting, see [Moses the Faithful Shepherd and the Messianic Figures in Yesod](#moses-faithful-shepherd-messianic-figures).",
+      "For a close comparison of scribal forms, manuscript evidence, and spiritual interpretation, see [How Heh and Qof Took Shape in Hod](#heh-qof-hebrew-letter-forms)."
     ]
   },
   {
@@ -406,6 +408,20 @@ window.TREE_STUDIES = [
       "**Why Netzach.** The same written form recurs across readings of hiding, exile, and return. The Zohar’s citation of Isaiah includes the word *la-netzach*, “forever.” That echo suits this library’s theme of what endures or returns. The placement is the project’s correspondence.",
       "**Try it aloud.** Read *ayekah* as a voice calling to someone who is hiding. Pause, then read *eikhah* as a lament over a place that has grown empty. Give the two words separate captions and let the change of voice carry the connection. On a third pass, read Lamentations 5:21, where the voice asks to be brought back. Ask who speaks, whom they address, and what changes across those three readings. [Lamentations 5:21](https://www.sefaria.org/Lamentations.5.21)",
       "For another close reading in which the Zohar changes who acts and what the act accomplishes, see [From Creating the World to Sustaining It in Binah](#zohar-torah-creating-and-sustaining)."
+    ]
+  },
+  {
+    "slug": "heh-qof-hebrew-letter-forms",
+    "title": "How Heh and Qof Took Shape",
+    "parent": "hod",
+    "blocks": [
+      "**Question.** In what sense is ה a ד plus a י? Does ק break down into ר and ז in the same way?",
+      "**What a scribe draws.** In *Mishnat Soferim*, the back of ה is squared like ד, without requiring the full heel of a standalone ד. Its short, detached left stroke is likened to י. So ד plus י is a good mnemonic for this scribal form. Rabbi Aaron L. Raskin also attributes that reading to the Maharal. For ק, the same manual specifies a short right leg that bends inward like a bent kaf כ, and compares the separate left leg to a shortened final nun ן. A Lurianic teaching as translated and adapted by Moshe Yaakov Wisnefsky instead depicts ק as a truncated כ and a lowered ז. Chabad’s modern letter study describes the head as ר-like. The sources support different comparisons. The exact pairing ר plus ז combines two ways of describing the shape. [Mishnat Soferim, entries on Heh and Qof](https://www.hasoferet.com/halakha-for-scribes/mishnat-soferim/) · [Lurianic teaching on tzedakah](https://www.chabad.org/kabbalah/article_cdo/aid/702400/jewish/The-Kabbala-of-Charity.htm) · [Chabad letter study on Qof](https://www.chabad.org/library/article_cdo/aid/137091/jewish/Kuf.htm) [Raskin on Heh](https://www.chabad.org/library/article_cdo/aid/137077/jewish/Heh.htm)",
+      "**Dated evidence.** The Great Isaiah Scroll (ca. 125 BCE) uses the Jewish script ancestral to modern square Hebrew. The paleo-Hebrew Leviticus scroll 11Q1 is dated paleographically to roughly 1–50 CE. Hebrew could be written in both scripts during the Second Temple period, and a surviving manuscript in the older style can be younger than one in the newer style. Square Hebrew developed from Aramaic letter forms. To make a claim about how a letter arose, compare the same sign across dated witnesses. Taking a later form apart gives evidence about how its shape can be described or interpreted. [Israel Museum, Great Isaiah Scroll](https://www.imj.org.il/sites/default/files/IMJ%20Great%20Isaiah%20Scroll%20Exhibition.pdf#page=2) · [Israel Antiquities Authority, images of both scripts](https://www.deadseascrolls.org.il/learn-about-the-scrolls/languages-and-scripts) · [Segal et al., comparative dating, p. 12](https://openscholar.huji.ac.il/sites/default/files/he_bible_project/files/m._segal1.1.pdf) · [Posen Library, script history](https://www.posenlibrary.com/sites/default/files/2025-03/Vol%201%20Intro.pdf)",
+      "**What the gap can mean.** Menachot 29b compares ה to a portico. The bottom allows departure, while the opening above the suspended leg offers a way back through teshuvah with divine assistance. Shabbat 104a also reads the suspended leg of ק as an opening for return. In the Lurianic exposition on tzedakah, the longer leg of ק carries a different meaning: what flows through the letter extends below the line, while the leg of ה stays within it. The rabbinic and Kabbalistic readings each identify a feature and make it carry a spiritual relation. [Menachot 29b](https://www.sefaria.org/Menachot.29b) · [Shabbat 104a](https://www.sefaria.org/Shabbat.104a) · [Lurianic teaching on tzedakah](https://www.chabad.org/kabbalah/article_cdo/aid/702400/jewish/The-Kabbala-of-Charity.htm)",
+      "**Why Hod.** A letter’s written form transmits the text, and features such as its gap or the reach of its leg can also become material for interpretation. Hod holds both questions. A manuscript shows what a hand wrote. A scribal manual prescribes how to write. A derash makes something of the difference.",
+      "**Try it.** Find the letters ק and ה in *konehu* (קֹנֵהוּ, “its owner”) in Isaiah 1:3, in a printed Tanakh, then locate the corresponding passage in column 1 of the Great Isaiah Scroll. Sketch the two forms and mark the roof, detached stroke, and baseline. Compare both with the scribal guide’s illustrations. For the paleo-Hebrew witness, use the IAA’s image of 11Q1 and check a transcription before assigning modern letters to the strokes. In a separate note, draw what the two Talmud passages read as an opening. Keep the dates of the hands you compare beside your sketches. [Isaiah 1:3](https://www.sefaria.org/Isaiah.1.3) · [Column 1 facsimile and transcription](https://theosislibrary.com/library/verified-1qisaa-isa-1)",
+      "For how letter forms participate in a larger reading of the divine names, see [How the Divine Names Fit Together in Tiferet](#how-the-divine-names-fit-together)."
     ]
   }
 ];
