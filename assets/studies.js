@@ -86,7 +86,8 @@ window.TREE_STUDIES = [
       "# Practice",
       "When two studies seem to illuminate one another, write down what each contributes to the shared picture. Preserve their source links so the reader can follow both paths.",
       "[How the Divine Names Fit Together](#how-the-divine-names-fit-together)",
-      "[When the Same Interval Sounds Different](#timbre-and-musical-consonance)"
+      "[When the Same Interval Sounds Different](#timbre-and-musical-consonance)",
+      "[What Alef Does Between Mem and Shin](#alef-between-mem-and-shin)"
     ]
   },
   {
@@ -421,7 +422,22 @@ window.TREE_STUDIES = [
       "**What the gap can mean.** Menachot 29b compares ה to a portico. The bottom allows departure, while the opening above the suspended leg offers a way back through teshuvah with divine assistance. Shabbat 104a also reads the suspended leg of ק as an opening for return. In the Lurianic exposition on tzedakah, the longer leg of ק carries a different meaning: what flows through the letter extends below the line, while the leg of ה stays within it. The rabbinic and Kabbalistic readings each identify a feature and make it carry a spiritual relation. [Menachot 29b](https://www.sefaria.org/Menachot.29b) · [Shabbat 104a](https://www.sefaria.org/Shabbat.104a) · [Lurianic teaching on tzedakah](https://www.chabad.org/kabbalah/article_cdo/aid/702400/jewish/The-Kabbala-of-Charity.htm)",
       "**Why Hod.** A letter’s written form transmits the text, and features such as its gap or the reach of its leg can also become material for interpretation. Hod holds both questions. A manuscript shows what a hand wrote. A scribal manual prescribes how to write. A derash makes something of the difference.",
       "**Try it.** Find the letters ק and ה in *konehu* (קֹנֵהוּ, “its owner”) in Isaiah 1:3, in a printed Tanakh, then locate the corresponding passage in column 1 of the Great Isaiah Scroll. Sketch the two forms and mark the roof, detached stroke, and baseline. Compare both with the scribal guide’s illustrations. For the paleo-Hebrew witness, use the IAA’s image of 11Q1 and check a transcription before assigning modern letters to the strokes. In a separate note, draw what the two Talmud passages read as an opening. Keep the dates of the hands you compare beside your sketches. [Isaiah 1:3](https://www.sefaria.org/Isaiah.1.3) · [Column 1 facsimile and transcription](https://theosislibrary.com/library/verified-1qisaa-isa-1)",
-      "For how letter forms participate in a larger reading of the divine names, see [How the Divine Names Fit Together in Tiferet](#how-the-divine-names-fit-together)."
+      "For how letter forms participate in a larger reading of the divine names, see [How the Divine Names Fit Together in Tiferet](#how-the-divine-names-fit-together).",
+      "For a case where a letter’s role can stay the same as its written position changes, see [What Alef Does Between Mem and Shin in Tiferet](#alef-between-mem-and-shin)."
+    ]
+  },
+  {
+    "slug": "alef-between-mem-and-shin",
+    "title": "What Alef Does Between Mem and Shin",
+    "parent": "tiferet",
+    "blocks": [
+      "**Question.** When Alef stands between Mem and Shin, does it separate them, mediate their relation, or decide between them?",
+      "**What the Hebrew says.** *Sefer Yetzirah* calls א, מ, and ש the three mothers. In the Gra version, 2:1 pairs Mem with stillness or humming and Shin with hissing, then describes Alef as the breath of air that is מַכְרִיעַ בֵּינְתַיִם (*makhriaʿ beintayim*). The same expression follows two pans of a scale, merit and liability, where the tongue of decree decides between them. The scale gives the verb force: the third element can tip or determine the balance. “Separates” catches the idea of keeping two sides distinct. On its own it leaves out the work the middle does. [Sefer Yetzirah, Gra version 2:1](https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.2.1) · [Chapter 3, §§1 and 4–9](https://www.zoharonline.org/sefer-yetzirah/english/gra-version/chapter-3/)",
+      "**Dated witness.** In the recension transmitted with Saadia Gaon’s tenth-century commentary, chapter 3 §2 sets ascending fire and descending water beside wind, which balances them, and then repeats the relation for Shin, Mem, and Alef. Thus the mediating role is attested outside the later Gra version. A. Peter Hayman’s 2004 critical edition compares early recensions and is a place to check wording across witnesses. A witness dates the attestation. The date of the work’s original composition is a separate question. [Saadia recension, ch. III §2](https://www.themathesontrust.org/papers/judaism/saadia.pdf) · [Hayman, critical edition](https://www.mohrsiebeck.com/en/book/sefer-yesira-9783161587955/)",
+      "**Role and position.** The Gra version repeats the pattern across world, year, and person: air among water and fire, mildness between cold and heat, and trunk between belly and head. Its permutations give a useful test. In מ־א־ש (3:8) Alef appears in the middle of the sequence. In א־מ־ש (3:7) it comes first. Alef’s mediating role can be described independently of its position in any one spelling. These are textual correspondences between domains.",
+      "**Why Tiferet.** The medieval commentary printed under Ramban’s name and attributed to Azriel of Gerona in the Vatican manuscript catalogue explicitly identifies the mediating air with Tiferet, in which both sides are encompassed. This gives the placement a source. The sefirah identification belongs to the commentary. The three mothers and the scale belong to the earlier text. [Commentary, chapter III](https://www.zoharonline.org/sefer-yetzirah/english/ramban/chapter-3/) · [Vatican Hebrew manuscript catalogue, p. 474 of the PDF](https://www.nli.org.il/media/26037/vaticanhebmss.pdf#page=474)",
+      "**Try it.** Draw the three letters on cards. First lay them out in the two orders above and check what moves. Then draw a wall between two pans, followed by a scale with a pivot and a pointer. In each sketch, move one pan and ask what the middle does. In a practical disagreement, give each side one sentence and name a criterion that could decide between them. A criterion can favor one side or change the terms of the decision. Ask which of your sketches represents that function.",
+      "For a distinct question about how scribes and commentators describe the parts of written letters, see [How Heh and Qof Took Shape in Hod](#heh-qof-hebrew-letter-forms)."
     ]
   }
 ];
