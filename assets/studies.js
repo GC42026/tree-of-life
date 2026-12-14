@@ -135,7 +135,8 @@ window.TREE_STUDIES = [
       "[Related study in Binah on scores and type boundaries](#personality-scores-and-type-boundaries).",
       "[Moses the Faithful Shepherd and the Messianic Figures](#moses-faithful-shepherd-messianic-figures)",
       "[What a Recommendation Can Infer About You](#what-a-recommendation-can-infer)",
-      "For what happens to listening preferences when the sound spectrum changes, see [When the Same Interval Sounds Different in Tiferet](#timbre-and-musical-consonance)."
+      "For what happens to listening preferences when the sound spectrum changes, see [When the Same Interval Sounds Different in Tiferet](#timbre-and-musical-consonance).",
+      "For the meeting of Yesod and Malkhut in Judah’s approach to Joseph, see [Vayigash: When a Promise Becomes an Offer in Malkhut](#vayigash-judah-guarantee)."
     ]
   },
   {
@@ -151,7 +152,8 @@ window.TREE_STUDIES = [
       "Record the date, the artifact or observation, the test or procedure, the result, and the change it suggests for the next iteration.",
       "# Studies",
       "[Evidence in Longevity and Clinical AI](#clinical-ai) compares a human aging biomarker with a randomized test of AI-supported breast screening.",
-      "[Mount Gerizim and Samaritan Worship](#mount-gerizim-and-samaritan-worship)"
+      "[Mount Gerizim and Samaritan Worship](#mount-gerizim-and-samaritan-worship)",
+      "[Vayigash: When a Promise Becomes an Offer](#vayigash-judah-guarantee)"
     ]
   },
   {
@@ -438,6 +440,20 @@ window.TREE_STUDIES = [
       "**Why Tiferet.** The medieval commentary printed under Ramban’s name and attributed to Azriel of Gerona in the Vatican manuscript catalogue explicitly identifies the mediating air with Tiferet, in which both sides are encompassed. This gives the placement a source. The sefirah identification belongs to the commentary. The three mothers and the scale belong to the earlier text. [Commentary, chapter III](https://www.zoharonline.org/sefer-yetzirah/english/ramban/chapter-3/) · [Vatican Hebrew manuscript catalogue, p. 474 of the PDF](https://www.nli.org.il/media/26037/vaticanhebmss.pdf#page=474)",
       "**Try it.** Draw the three letters on cards. First lay them out in the two orders above and check what moves. Then draw a wall between two pans, followed by a scale with a pivot and a pointer. In each sketch, move one pan and ask what the middle does. In a practical disagreement, give each side one sentence and name a criterion that could decide between them. A criterion can favor one side or change the terms of the decision. Ask which of your sketches represents that function.",
       "For a distinct question about how scribes and commentators describe the parts of written letters, see [How Heh and Qof Took Shape in Hod](#heh-qof-hebrew-letter-forms)."
+    ]
+  },
+  {
+    "slug": "vayigash-judah-guarantee",
+    "title": "Vayigash: When a Promise Becomes an Offer",
+    "parent": "malkhut",
+    "blocks": [
+      "**Study for December 19, 2026 · 9 Tevet 5787.** Vayigash runs from Genesis 44:18 to 47:27. Judah pleads for Benjamin, Joseph reveals himself, and Jacob’s household moves to Egypt. The portion closes with Joseph administering the famine and Israel settling in Goshen. How does Judah’s speech change what becomes possible between the brothers? [Reading and calendar](https://www.hebcal.com/sedrot/vayigash-20261219)",
+      "**Peshat.** In Genesis 43:9, Judah guarantees Benjamin’s return to Jacob. In 44:27–29, he retells Jacob’s words to Joseph, including Jacob’s belief that the son who disappeared was torn apart. Joseph hears his father’s account of his own disappearance. In 44:32, Judah recalls his pledge, then offers to serve in Benjamin’s place in 44:33. At the start of chapter 45, Joseph dismisses his attendants and reveals himself. This is the order the narrative gives. It leaves Joseph’s full reasoning unstated. [Genesis 43:8–9](https://www.sefaria.org/Genesis.43.8-9) · [Genesis 44:18–34](https://www.sefaria.org/Genesis.44.18-34) · [Genesis 45:1–5](https://www.sefaria.org/Genesis.45.1-5)",
+      "**Remez and derash.** Track the recurrence of ערב, the root Judah uses for standing surety, from his private promise to his public appeal. Then compare Bereshit Rabbah 93:6, which reads the verb *vayigash*, “approached,” through other biblical scenes of conflict, conciliation, and prayer. Rabbi Elazar allows for all three. The repeated word links the scenes, and each new setting gives it a different force. [Bereshit Rabbah 93:6](https://www.sefaria.org/Bereshit_Rabbah.93.6?no_applink=1)",
+      "**Sod and the Tree.** Zohar Vayigash §§23–31 reads the assembled kings of Psalm 48:5 as Judah and Joseph. Section 31 makes Judah’s surety the reason he approaches. The interpretive wording in the linked edition identifies Judah with Malkhut and Joseph with Yesod. The Zohar brings two kings and two worlds into relation. Malkhut is the home here because the scene turns on how Judah gives his guarantee practical form. Yesod adds a distinct question about the connection that makes the disclosed relationship possible. [Psalm 48:5](https://www.sefaria.org/Psalms.48.5) · [Zohar, Vayigash §§23–31](https://www.zohar.com/zohar/Vayigash/verses/23-31)",
+      "**Adam HaRishon and Adam Kadmon.** Earlier in Vayigash, the Zohar describes correspondence between upper and lower worlds and speaks of Adam’s role in bringing creation into unity (§§10–14). For a later lens on the brothers, Baal HaSulam’s *600,000 Souls* asks how apparent separation relates to the one soul of Adam HaRishon. Adam Kadmon belongs to a different level of the map. In the Lurianic order taught in Bnei Baruch, it names the first world of emanation after restriction. Use the common-soul lens to ask what one brother takes on for another. Keep Adam Kadmon as a distinct node in the map of worlds. These later lenses are study connections. [Zohar, Vayigash §§10–14](https://www.zohar.com/zohar/Vayigash/verses/10-22) · [Baal HaSulam, 600,000 Souls](https://kabbalahmedia.info/en/sources/qMeV5M3Y) · [Bnei Baruch lesson on Adam Kadmon](https://kabbalahmedia.info/en/lessons/cu/pMiexNzi?activeTab=transcription)",
+      "**Try it · speaking within speaking.** Read 44:27–33 aloud twice. Mark Judah speaking now, Jacob’s quoted words, and Judah quoting his own earlier pledge. Draw arrows from each quoted speaker to their original listener and then to Joseph, who hears all three voices in the room. Change the voice slightly at each transition. Compare what Jacob’s words reveal to Joseph with what Judah’s offer requires of Judah. For an Atlas map, attach each arrow to its verse and keep the Zohar’s Yesod–Malkhut relation on its own layer.",
+      "Follow the distinct question of how a relation is established in [Yesod](#yesod)."
     ]
   }
 ];
