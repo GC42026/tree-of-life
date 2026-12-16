@@ -102,7 +102,8 @@ window.TREE_STUDIES = [
       "**Practice.** Watch the first, fifth, and sixth alignments. Record what repeats in the relationship and what shifts in the location. Use the same question for a repeating study or observation practice.",
       "[Read the full Venus–Mars crossover in Gevurah](#gevurah).",
       "[Structured Exercise After Colon Cancer](#structured-exercise-after-colon-cancer)",
-      "[Ayeka and Eicha: The Call and the Lament](#ayeka-eicha-call-and-lament)"
+      "[Ayeka and Eicha: The Call and the Lament](#ayeka-eicha-call-and-lament)",
+      "[The Caffeine–Sleep Loop](#caffeine-sleep-loop)"
     ]
   },
   {
@@ -137,7 +138,8 @@ window.TREE_STUDIES = [
       "[Moses the Faithful Shepherd and the Messianic Figures](#moses-faithful-shepherd-messianic-figures)",
       "[What a Recommendation Can Infer About You](#what-a-recommendation-can-infer)",
       "For what happens to listening preferences when the sound spectrum changes, see [When the Same Interval Sounds Different in Tiferet](#timbre-and-musical-consonance).",
-      "For the meeting of Yesod and Malkhut in Judah’s approach to Joseph, see [Vayigash: When a Promise Becomes an Offer in Malkhut](#vayigash-judah-guarantee)."
+      "For the meeting of Yesod and Malkhut in Judah’s approach to Joseph, see [Vayigash: When a Promise Becomes an Offer in Malkhut](#vayigash-judah-guarantee).",
+      "For a measured example of why the timing of an input matters across a repeated cycle, see [The Caffeine–Sleep Loop in Netzach](#caffeine-sleep-loop)."
     ]
   },
   {
@@ -470,6 +472,21 @@ window.TREE_STUDIES = [
       "**Why Binah.** Before linking two systems, identify what each counts and which relationships would survive the link. As a symbolic comparison, both invite a question about how a limited set of elements generates many forms. The elements and the rules of combination have to be established separately in each domain. In Ashlag’s account, completeness concerns the spiritual relations the sefirot describe.",
       "**Try it.** Pair 22 letter cards with 22 numbered chromosome cards. Shuffle the chromosomes and pair them again. Every shuffle preserves the count, and there are 22!, or about 1.12 × 10²¹, possible pairings. To test a specific claim, specify the pairings, source for each letter property, and independently measured chromosome feature before looking at the data. For example, a claim based on the text’s three mother letters could predict an independently defined feature in their three assigned chromosomes. Score those predictions on held-out data against shuffled assignments. If the rule relies only on alphabet order, test the same rule with another 22-letter alphabet. Record what outcome would make you abandon the claim.",
       "For a textual example of a letter’s function holding across more than one arrangement, see [What Alef Does Between Mem and Shin in Tiferet](#alef-between-mem-and-shin)."
+    ]
+  },
+  {
+    "slug": "caffeine-sleep-loop",
+    "title": "The Caffeine–Sleep Loop",
+    "parent": "netzach",
+    "blocks": [
+      "**Question.** When caffeine makes us feel more capable now, how much of that benefit carries into the next day? Does the same habit sometimes help create the fatigue it relieves?",
+      "**Sleep in everyday life.** In the 2023 CRAVE randomized crossover trial, 100 adults (mean age 39, 51% women) spent 14 days receiving assignments to drink caffeinated coffee or avoid caffeine. On coffee-assigned days, participants averaged 36 fewer minutes of sleep that night (95% CI, 25–47 fewer) and took about 1,058 more steps (95% CI, 441–1,675 more). Both were secondary outcomes. This short, unblinded trial tested a coffee habit in daily life. It could not isolate caffeine from the other effects of drinking coffee. [Marcus et al., New England Journal of Medicine (2023)](https://www.nejm.org/doi/full/10.1056/NEJMoa2204737)",
+      "**Dose, timing, and perception.** In a double-blind crossover trial published in *Sleep* in 2025, 23 young adult men with moderate habitual intake completed placebo and 100 mg or 400 mg conditions at 4, 8, or 12 hours before bed. At four hours, the 400 mg dose shortened objectively measured sleep by an estimated 50.6 minutes versus placebo. At eight hours it reduced sleep efficiency, even though participants did not report significantly worse sleep quality. The 100 mg conditions showed no statistically detectable differences in this small sample. A December 2025 meta-analysis of 22 controlled crossover trials (956 healthy adults) found about 35 minutes less sleep on average after acute caffeine versus placebo. The average pools different conditions and cannot establish a universal cutoff. [Gardiner et al., Sleep (2025)](https://doi.org/10.1093/sleep/zsae230) · [Controlled crossover meta-analysis, Sleep Medicine (2025)](https://pubmed.ncbi.nlm.nih.gov/41124973/)",
+      "**What the next dose can do.** In a 2013 double-blind study of 369 people after overnight abstinence, caffeine improved several alertness and performance measures versus placebo in medium-to-high habitual consumers. Among people with little or no habitual intake, some motor responses also sped up, while several other mental performance measures changed little. The comparison illustrates how a short-term improvement in a regular user can include relief of withdrawal. [Rogers et al., Psychopharmacology (2013)](https://pubmed.ncbi.nlm.nih.gov/23108937/)",
+      "**What the studies can establish.** Taken together, these results support two links in a plausible cycle: caffeine can disrupt that night’s sleep, and the next dose can relieve tiredness or withdrawal. The studies did not track whether the same individuals escalated caffeine use over time. They measured short-term sleep, activity, and task performance. They offer no direct estimate of lifespan, healthspan, or whether caffeine use distorts knowledge produced by a society.",
+      "**Why Netzach.** This library studies what happens when a pattern repeats. The relevant interval runs from a dose through a night’s sleep to the next decision. In *Pirkei Avot* 2:9, Rabbi Shimon praises רוֹאֶה אֶת הַנּוֹלָד, seeing what follows from an action. The text supplies a practice of foresight. The trials measure particular consequences. [Pirkei Avot 2:9](https://www.sefaria.org/Pirkei_Avot.2.9)",
+      "**Try it.** For a week, observe an existing routine without changing intake. Record sleep and wake times, caffeine timing, and two separate ratings: alertness after the first serving and alertness the next morning before caffeine. Mark unusually short nights, shift changes, or other disruptions. Before reviewing the notes, write down what would count as evidence for your proposed pattern. A diary can reveal what to ask next. Fatigue can change both caffeine use and bedtime, so the diary alone cannot establish causation.",
+      "For a general method of identifying where a repeated process can change, see [Enneagram, recurrence, and intervention in Yesod](#yesod)."
     ]
   }
 ];
